@@ -1,0 +1,49 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "designResolution": {
+      "width": 720,
+      "height": 1280,
+      "fitHeight": true,
+      "fitWidth": false
+    }
+  },
+  "layer": [
+    {
+      "name": "MENU",
+      "value": 1
+    }
+  ],
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "PLAYER"
+      },
+      {
+        "index": 2,
+        "name": "MONSTER"
+      },
+      {
+        "index": 3,
+        "name": "PLAYER_WEAPON"
+      },
+      {
+        "index": 4,
+        "name": "MONSTER_WEAPON"
+      },
+      {
+        "index": 5,
+        "name": "OBSTACLE"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 1,
+      "1": 52,
+      "2": 42,
+      "3": 52,
+      "4": 42,
+      "5": 30
+    }
+  }
+}

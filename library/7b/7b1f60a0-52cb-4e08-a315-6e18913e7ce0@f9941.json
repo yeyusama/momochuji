@@ -1,0 +1,90 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "towerDefense_tilesheet",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1472,
+      "height": 830
+    },
+    "offset": {
+      "x": 0,
+      "y": 1
+    },
+    "originalSize": {
+      "width": 1472,
+      "height": 832
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "vertices": {
+      "rawPosition": [
+        -736,
+        -415,
+        0,
+        736,
+        -415,
+        0,
+        -736,
+        415,
+        0,
+        736,
+        415,
+        0
+      ],
+      "indexes": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "uv": [
+        0,
+        832,
+        1472,
+        832,
+        0,
+        2,
+        1472,
+        2
+      ],
+      "nuv": [
+        0,
+        0.002403846153846154,
+        1,
+        0.002403846153846154,
+        0,
+        1,
+        1,
+        1
+      ],
+      "minPos": {
+        "x": -736,
+        "y": -415,
+        "z": 0
+      },
+      "maxPos": {
+        "x": 736,
+        "y": 415,
+        "z": 0
+      }
+    },
+    "texture": "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@6c48a",
+    "packable": true,
+    "pixelsToUnit": 100,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "meshType": 0
+  }
+}

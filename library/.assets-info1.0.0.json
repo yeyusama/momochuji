@@ -1,0 +1,1195 @@
+{
+  "version": "1.0.0",
+  "map": {
+    "D:\\wxgame\\momochuji\\assets\\scene.meta": {
+      "time": 1757570452531.864
+    },
+    "D:\\wxgame\\momochuji\\assets\\scene": {
+      "time": 1767943913102.323,
+      "uuid": "7cfc156a-42c5-4bf5-87fe-c73c582d8d68"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res.meta": {
+      "time": 1757570581219.8486
+    },
+    "D:\\wxgame\\momochuji\\assets\\res": {
+      "time": 1761793020286.9158,
+      "uuid": "adbaebff-41a0-4cd2-b957-a0aa00287084"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation.meta": {
+      "time": 1757570633742.2046
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation": {
+      "time": 1761793020376.9202,
+      "uuid": "7b7465fd-ca0c-432c-8c86-fb18db8d5a51"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\Joystick.png.meta": {
+      "time": 1757572372360.6313
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\JoystickPack Preview.png.meta": {
+      "time": 1757572372373.3855
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\JoystickPack.png.meta": {
+      "time": 1757572372377.4521
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\LargeHandleFilled.png.meta": {
+      "time": 1757572372355.6265
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\LargeHandleFilledGrey.png.meta": {
+      "time": 1757572372575.1694
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\SmallHandle.png.meta": {
+      "time": 1757572372562.965
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\SmallHandleFilledGrey.png.meta": {
+      "time": 1757572372564.966
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\LargeHandleFilled.png": {
+      "time": 1563647341722.7476,
+      "uuid": "2e66cb1b-9045-4384-8ec3-6c85094deb15"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\Joystick.png": {
+      "time": 1563647341675.8733,
+      "uuid": "e5a1cbef-0956-473e-8f55-99b97cc51b0a"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\JoystickPack Preview.png": {
+      "time": 1563647294995.6626,
+      "uuid": "a09bbcba-6976-4522-aac6-d684ef0f88ab"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\JoystickPack.png": {
+      "time": 1563647294993.6677,
+      "uuid": "62069a2d-6177-4ac6-be9e-6615d87cdbc4"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\SmallHandle.png": {
+      "time": 1563647341674.8755,
+      "uuid": "feef6985-65e9-49fe-9199-2178f1e7d893"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\SmallHandleFilledGrey.png": {
+      "time": 1563647341729.7302,
+      "uuid": "c097c59c-a690-4b3e-ba77-a8605810f094"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\operation\\LargeHandleFilledGrey.png": {
+      "time": 1563647341724.7427,
+      "uuid": "015d943e-c8f2-4c87-89f3-dd6a8b79b905"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\prefab.meta": {
+      "time": 1757572448337.8994
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\prefab": {
+      "time": 1757573028278.15,
+      "uuid": "8776ea30-bf78-4720-9a62-5aa0f31f431d"
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage.meta": {
+      "time": 1757573069336.4412
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage": {
+      "time": 1761793020037.895,
+      "uuid": "cddb2b27-773d-4c0f-85ce-a52d1c0f8a6a"
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI.meta": {
+      "time": 1757573076217.208
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI": {
+      "time": 1761793020042.8958,
+      "uuid": "c1407acd-5f9b-414d-8194-a5385143d835"
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick.meta": {
+      "time": 1757573081671.581
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick": {
+      "time": 1761793020063.8972,
+      "uuid": "36753490-4637-4286-8ba6-7684a1c47f9f"
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\JoystickSplitted.png.meta": {
+      "time": 1757573122478.694
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\SmallHandleFilled.png.meta": {
+      "time": 1757573122468.6958
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\SmallHandleFilled.png": {
+      "time": 1563647341677.9,
+      "uuid": "29f8b334-521e-4837-ada3-b3d637800a23"
+    },
+    "D:\\wxgame\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\JoystickSplitted.png": {
+      "time": 1563647341683.8518,
+      "uuid": "27da4e42-ee66-4721-b27e-9a186b916cf3"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts.meta": {
+      "time": 1757573417656.919
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts": {
+      "time": 1767944748449.6716,
+      "uuid": "7d9d65af-00a8-4aef-9eb8-2276ae2cd0df"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Joystick.ts.meta": {
+      "time": 1757573441348.1162
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Joystick.ts": {
+      "time": 1760513393765.6602,
+      "uuid": "adbac7e2-81b6-4d17-8284-357914d2ad50"
+    },
+    "D:\\wxgame\\momochuji\\assets\\animations.meta": {
+      "time": 1757583337918.8416
+    },
+    "D:\\wxgame\\momochuji\\assets\\animations": {
+      "time": 1761793020031.8943,
+      "uuid": "49662dec-9c40-44d1-9cdf-bb5578be9258"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image.meta": {
+      "time": 1757583756747.7654
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer.meta": {
+      "time": 1757583756748.7693
+    },
+    "D:\\wxgame\\momochuji\\assets\\image": {
+      "time": 1761793020077.8975,
+      "uuid": "dde75832-61eb-4245-afd8-e6eab39b1293"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer": {
+      "time": 1761793020245.9104,
+      "uuid": "fc735283-a5d9-4da4-a213-eca19ac8d5a1"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\dead0.png.meta": {
+      "time": 1757583756971.7817
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\dead1.png.meta": {
+      "time": 1757583756955.7812
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run0.png.meta": {
+      "time": 1757583756950.7852
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run1.png.meta": {
+      "time": 1757583756958.7847
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run2.png.meta": {
+      "time": 1757583756964.7817
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run3.png.meta": {
+      "time": 1757583757016.7874
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run4.png.meta": {
+      "time": 1757583757019.7864
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run5.png.meta": {
+      "time": 1757583757011.785
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run6.png.meta": {
+      "time": 1757583757028.7864
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\stand0.png.meta": {
+      "time": 1757583757025.787
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\stand1.png.meta": {
+      "time": 1757583757065.7888
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\stand2.png.meta": {
+      "time": 1757583757071.789
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run0.png": {
+      "time": 1756977637477.6814,
+      "uuid": "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\dead1.png": {
+      "time": 1756977637542.7332,
+      "uuid": "c53b3e3a-f9a7-40f4-b87b-34eb970ce816"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run1.png": {
+      "time": 1756977637483.3074,
+      "uuid": "c7185253-8f46-45b6-a93e-17f65dc87509"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run2.png": {
+      "time": 1756977637489.2952,
+      "uuid": "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\dead0.png": {
+      "time": 1756977637535.6885,
+      "uuid": "aea44ef6-c360-4b60-83db-263a61d13526"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run5.png": {
+      "time": 1756977637506.267,
+      "uuid": "de2c5d27-3719-4ae9-8306-2728c7609dcf"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run3.png": {
+      "time": 1756977637495.3105,
+      "uuid": "cd36f408-1055-4a76-a55d-073f38bfc0c4"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run4.png": {
+      "time": 1756977637501.124,
+      "uuid": "19af67c7-4593-4481-a6f9-233e568801cf"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\stand0.png": {
+      "time": 1756977637518.1045,
+      "uuid": "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\run6.png": {
+      "time": 1756977637512.0972,
+      "uuid": "386c6ffa-dcf8-4f00-9a46-cc6300c26e66"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\stand1.png": {
+      "time": 1756977637523.4458,
+      "uuid": "c2039067-1d98-4443-b5ac-de60e66985cf"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\payer\\stand2.png": {
+      "time": 1756977637529.703,
+      "uuid": "c999952a-3e5d-4952-94c9-061b01d1b900"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Player.ts.meta": {
+      "time": 1757584392043.7102
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Player.ts": {
+      "time": 1767950248320.4163,
+      "uuid": "681020b2-d4d5-4d88-9444-fa8c2bfdebb8"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Battle.ts.meta": {
+      "time": 1757657906028.9497
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Battle.ts": {
+      "time": 1767950197267.4644,
+      "uuid": "659ad14a-d779-4b5b-9e43-74976e6dadfa"
+    },
+    "D:\\wxgame\\momochuji\\assets\\animations\\idle.anim.meta": {
+      "time": 1757583584344.1628
+    },
+    "D:\\wxgame\\momochuji\\assets\\animations\\idle.anim": {
+      "time": 1757663452025.2588,
+      "uuid": "b49e2ed8-1648-44ad-80de-7cfd6a477a89"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map.meta": {
+      "time": 1760339732118.256
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map": {
+      "time": 1761793020310.915,
+      "uuid": "51f9d765-c164-48e8-a0f5-c603770f1436"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png.meta": {
+      "time": 1760341894305.5515
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map\\tiled.tmx.meta": {
+      "time": 1760339105641.235
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png": {
+      "time": 1469766180000,
+      "uuid": "7b1f60a0-52cb-4e08-a315-6e18913e7ce0"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map\\tiled.tmx": {
+      "time": 1760341681827.698,
+      "uuid": "59a2ded8-aae9-4d36-b809-585720e2f8ce"
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tsx.meta": {
+      "time": 1760339105629.909
+    },
+    "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tsx": {
+      "time": 1760341685548.782,
+      "uuid": "00362097-1581-4a1a-b7b1-8e7e7f3e82e4"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\BattleContext.ts.meta": {
+      "time": 1760343209745.341
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\BattleContext.ts": {
+      "time": 1767950527190.081,
+      "uuid": "e1fd39b3-75c5-4387-aa2b-7175840f8f6e"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Camera.ts.meta": {
+      "time": 1760343228459.9114
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Camera.ts": {
+      "time": 1760343483445.6604,
+      "uuid": "d7253f2d-14fa-4c3e-8a90-2b586c868fb2"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Monsters.meta": {
+      "time": 1760345334399.0022
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Monsters": {
+      "time": 1760578394430.5444,
+      "uuid": "b8f111e1-410d-483b-ba65-bc8339035106"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc.meta": {
+      "time": 1760346001848.077
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1.meta": {
+      "time": 1760346001849.0757
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc": {
+      "time": 1761793020081.8975,
+      "uuid": "be82aae8-f0fb-472f-9eaf-e830ab67985a"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1": {
+      "time": 1761793020137.9026,
+      "uuid": "360d17ab-9a61-442f-9c8f-c04af29f50ff"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-0.png.meta": {
+      "time": 1760346002000.0862
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-1.png.meta": {
+      "time": 1760346001997.086
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-2.png.meta": {
+      "time": 1760346002003.0884
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-3.png.meta": {
+      "time": 1760346002009.0886
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-4.png.meta": {
+      "time": 1760346001993.0857
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-dead.png.meta": {
+      "time": 1760346002035.0884
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-4.png": {
+      "time": 1760345866209.3733,
+      "uuid": "59325fbc-86ef-4e48-9968-930e467cc70d"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-1.png": {
+      "time": 1760345866173.3677,
+      "uuid": "20d83a95-2b0d-4628-86c1-05581ca59078"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-0.png": {
+      "time": 1760345866165.367,
+      "uuid": "79da21ff-439b-4b9f-a44e-053967e14dfd"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-2.png": {
+      "time": 1760345866191.3728,
+      "uuid": "bf0a3490-0115-4a7c-b33e-407254964804"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-3.png": {
+      "time": 1760345866199.3691,
+      "uuid": "cf463ade-df85-436e-bc17-e9d042b2bf91"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\npc\\level1\\Enemy-dead.png": {
+      "time": 1760345866218.3713,
+      "uuid": "5009b924-5730-4436-a86d-21b0c70afc89"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Constant.ts.meta": {
+      "time": 1760515207529.7034
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Constant.ts": {
+      "time": 1761724194563.7463,
+      "uuid": "58363027-8314-4803-9c8b-69faaceb682e"
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources.meta": {
+      "time": 1760521044618.1782
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources": {
+      "time": 1761793020425.926,
+      "uuid": "06998c6d-06fe-4b0a-95a7-7f82184887ac"
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\DamageText.prefab.meta": {
+      "time": 1760521099197.513
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\DamageText.prefab": {
+      "time": 1761793142198.2239,
+      "uuid": "4d7eac00-f2ab-4d48-af2c-d093c6bf51b7"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Util.ts.meta": {
+      "time": 1760521935737.8252
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Util.ts": {
+      "time": 1767949940234.8257,
+      "uuid": "f02245fa-4c84-47ac-8dfb-32e66f570a58"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\JuniorMonster.ts.meta": {
+      "time": 1760579704131.11
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\JuniorMonster.ts": {
+      "time": 1767950189778.046,
+      "uuid": "247bfcf4-ae47-450c-8ec2-b2fb8543096d"
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\JuniorMonster.prefab.meta": {
+      "time": 1760581125785.1953
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\JuniorMonster.prefab": {
+      "time": 1761810046226.922,
+      "uuid": "1a1850ff-ed38-494e-87ac-518ffc612113"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon.meta": {
+      "time": 1760594311424.4614
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon": {
+      "time": 1761793020271.9126,
+      "uuid": "ffa2aae1-a34c-4a1f-b8eb-0d4f8754eb65"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon\\Props_x.png.meta": {
+      "time": 1760594311594.9534
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon\\Props_y.png.meta": {
+      "time": 1760594311591.4724
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon\\Props_y.png": {
+      "time": 1757140349465.1777,
+      "uuid": "b029ce84-14ed-40a8-8218-bf7c27aae141"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon\\Props_x.png": {
+      "time": 1757140208083.689,
+      "uuid": "439987a4-d85f-4035-8e6e-6488d5dbfd83"
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\weapon_arrowheaad.prefab.meta": {
+      "time": 1760594368975.158
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\weapon_arrowheaad.prefab": {
+      "time": 1760602984237.0005,
+      "uuid": "818041bd-4f58-4704-80c8-3568a81abf75"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Weapon.ts.meta": {
+      "time": 1760597749065.7468
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Weapon.ts": {
+      "time": 1761554083766.8643,
+      "uuid": "fbfe7fc6-a1c5-4da0-9c7b-adce55407106"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\PoolManager.ts": {
+      "time": 1761554036991.6055,
+      "uuid": "d7c04997-6edb-4d0a-8270-80f388c6703b"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Surround.ts": {
+      "time": 1761724285102.8337,
+      "uuid": "2f588c4b-c668-4079-aafe-050ae2c58993"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Sword.ts": {
+      "time": 1761717682202.9758,
+      "uuid": "486e0c87-4b95-4135-922a-e329f8844764"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\PoolManager.ts.meta": {
+      "time": 1761554309586.8247
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Surround.ts.meta": {
+      "time": 1761709339279.6082
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Sword.ts.meta": {
+      "time": 1761717604833.2158
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\Surround.prefab": {
+      "time": 1761724510098.6516,
+      "uuid": "20cf0156-2993-4a4b-8a6b-3a4d621ce9cf"
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\Sword.prefab": {
+      "time": 1761725133972.5776,
+      "uuid": "9694a47d-777a-47d5-868d-b93f027aa28e"
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon\\Props_rotate.png": {
+      "time": 1757140208094.694,
+      "uuid": "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a"
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\Surround.prefab.meta": {
+      "time": 1761635681572.6438
+    },
+    "D:\\wxgame\\momochuji\\assets\\resources\\Sword.prefab.meta": {
+      "time": 1761554661939.4768
+    },
+    "D:\\wxgame\\momochuji\\assets\\image\\weapon\\Props_rotate.png.meta": {
+      "time": 1761554595240.86
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\ResUtil.ts.meta": {
+      "time": 1761814307651.4807
+    },
+    "D:\\wxgame\\momochuji\\assets\\scene\\battle.scene.meta": {
+      "time": 1757570460904.348
+    },
+    "D:\\wxgame\\momochuji\\assets\\scene\\battle.scene": {
+      "time": 1761793039286.0083,
+      "uuid": "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a"
+    },
+    "D:\\wxgame\\momochuji\\assets\\scene\\start.scene.meta": {
+      "time": 1767943913108.5015
+    },
+    "D:\\wxgame\\momochuji\\assets\\scene\\start.scene": {
+      "time": 1767945747268.0596,
+      "uuid": "e327fdd3-ca25-415f-b895-e5f412c9e85f"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Start.ts.meta": {
+      "time": 1767944302927.8494
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Start.ts": {
+      "time": 1767947684920.3943,
+      "uuid": "bac6b7f2-152a-4059-be56-bf2225d99503"
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Globals.ts.meta": {
+      "time": 1767944748455.6702
+    },
+    "D:\\wxgame\\momochuji\\assets\\Scripts\\Globals.ts": {
+      "time": 1767950496238.4475,
+      "uuid": "306c4e57-2e4b-4185-81a9-2191623122a5"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\animations": {
+      "time": 1761793020031.8943,
+      "uuid": "49662dec-9c40-44d1-9cdf-bb5578be9258"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage": {
+      "time": 1761793020037.895,
+      "uuid": "cddb2b27-773d-4c0f-85ce-a52d1c0f8a6a"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image": {
+      "time": 1761793020077.8975,
+      "uuid": "dde75832-61eb-4245-afd8-e6eab39b1293"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res": {
+      "time": 1761793020286.9158,
+      "uuid": "adbaebff-41a0-4cd2-b957-a0aa00287084"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources": {
+      "time": 1761793020425.926,
+      "uuid": "06998c6d-06fe-4b0a-95a7-7f82184887ac"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene": {
+      "time": 1767943913102.323,
+      "uuid": "7cfc156a-42c5-4bf5-87fe-c73c582d8d68"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts": {
+      "time": 1774277728655.8228,
+      "uuid": "7d9d65af-00a8-4aef-9eb8-2276ae2cd0df"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI": {
+      "time": 1761793020042.8958,
+      "uuid": "c1407acd-5f9b-414d-8194-a5385143d835"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc": {
+      "time": 1761793020081.8975,
+      "uuid": "be82aae8-f0fb-472f-9eaf-e830ab67985a"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer": {
+      "time": 1761793020245.9104,
+      "uuid": "fc735283-a5d9-4da4-a213-eca19ac8d5a1"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon": {
+      "time": 1761793020271.9126,
+      "uuid": "ffa2aae1-a34c-4a1f-b8eb-0d4f8754eb65"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map": {
+      "time": 1761793020310.915,
+      "uuid": "51f9d765-c164-48e8-a0f5-c603770f1436"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation": {
+      "time": 1761793020376.9202,
+      "uuid": "7b7465fd-ca0c-432c-8c86-fb18db8d5a51"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\prefab": {
+      "time": 1757573028278.15,
+      "uuid": "8776ea30-bf78-4720-9a62-5aa0f31f431d"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Monsters": {
+      "time": 1760578394430.5444,
+      "uuid": "b8f111e1-410d-483b-ba65-bc8339035106"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick": {
+      "time": 1761793020063.8972,
+      "uuid": "36753490-4637-4286-8ba6-7684a1c47f9f"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1": {
+      "time": 1761793020137.9026,
+      "uuid": "360d17ab-9a61-442f-9c8f-c04af29f50ff"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Battle.ts": {
+      "time": 1774349062989.7124,
+      "uuid": "659ad14a-d779-4b5b-9e43-74976e6dadfa"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattleContext.ts": {
+      "time": 1773852330407.4224,
+      "uuid": "e1fd39b3-75c5-4387-aa2b-7175840f8f6e"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Camera.ts": {
+      "time": 1773842773184.561,
+      "uuid": "d7253f2d-14fa-4c3e-8a90-2b586c868fb2"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Constant.ts": {
+      "time": 1774277718321.1807,
+      "uuid": "58363027-8314-4803-9c8b-69faaceb682e"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Globals.ts": {
+      "time": 1773852991133.3274,
+      "uuid": "306c4e57-2e4b-4185-81a9-2191623122a5"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Joystick.ts": {
+      "time": 1760513393765.6602,
+      "uuid": "adbac7e2-81b6-4d17-8284-357914d2ad50"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\JuniorMonster.ts": {
+      "time": 1774277678381.7227,
+      "uuid": "247bfcf4-ae47-450c-8ec2-b2fb8543096d"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Player.ts": {
+      "time": 1774349039301.765,
+      "uuid": "681020b2-d4d5-4d88-9444-fa8c2bfdebb8"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\PoolManager.ts": {
+      "time": 1773852979001.2888,
+      "uuid": "d7c04997-6edb-4d0a-8270-80f388c6703b"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Start.ts": {
+      "time": 1773842773209.1165,
+      "uuid": "bac6b7f2-152a-4059-be56-bf2225d99503"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Surround.ts": {
+      "time": 1774349013839.0718,
+      "uuid": "2f588c4b-c668-4079-aafe-050ae2c58993"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Sword.ts": {
+      "time": 1774349006763.7273,
+      "uuid": "486e0c87-4b95-4135-922a-e329f8844764"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Util.ts": {
+      "time": 1773842773184.561,
+      "uuid": "f02245fa-4c84-47ac-8dfb-32e66f570a58"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Weapon.ts": {
+      "time": 1774348994808.4612,
+      "uuid": "fbfe7fc6-a1c5-4da0-9c7b-adce55407106"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\animations.meta": {
+      "time": 1757583337918.8416
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage.meta": {
+      "time": 1757573069336.4412
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image.meta": {
+      "time": 1757583756747.7654
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res.meta": {
+      "time": 1757570581219.8486
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources.meta": {
+      "time": 1760521044618.1782
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene.meta": {
+      "time": 1757570452531.864
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts.meta": {
+      "time": 1757573417656.919
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI.meta": {
+      "time": 1757573076217.208
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc.meta": {
+      "time": 1760346001848.077
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer.meta": {
+      "time": 1757583756748.7693
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon.meta": {
+      "time": 1760594311424.4614
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map.meta": {
+      "time": 1760339732118.256
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation.meta": {
+      "time": 1757570633742.2046
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\prefab.meta": {
+      "time": 1757572448337.8994
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Monsters.meta": {
+      "time": 1760345334399.0022
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick.meta": {
+      "time": 1757573081671.581
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1.meta": {
+      "time": 1760346001849.0757
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Battle.ts.meta": {
+      "time": 1757657906028.9497
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattleContext.ts.meta": {
+      "time": 1760343209745.341
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Camera.ts.meta": {
+      "time": 1760343228459.9114
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Constant.ts.meta": {
+      "time": 1760515207529.7034
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Globals.ts.meta": {
+      "time": 1767944748455.6702
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Joystick.ts.meta": {
+      "time": 1757573441348.1162
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\JuniorMonster.ts.meta": {
+      "time": 1760579704131.11
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Player.ts.meta": {
+      "time": 1757584392043.7102
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\PoolManager.ts.meta": {
+      "time": 1761554309586.8247
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Start.ts.meta": {
+      "time": 1767944302927.8494
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Surround.ts.meta": {
+      "time": 1761709339279.6082
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Sword.ts.meta": {
+      "time": 1761717604833.2158
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Util.ts.meta": {
+      "time": 1760521935737.8252
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Weapon.ts.meta": {
+      "time": 1760597749065.7468
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\animations\\idle.anim": {
+      "time": 1757663452025.2588,
+      "uuid": "b49e2ed8-1648-44ad-80de-7cfd6a477a89"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\DamageText.prefab": {
+      "time": 1761793142198.2239,
+      "uuid": "4d7eac00-f2ab-4d48-af2c-d093c6bf51b7"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\JuniorMonster.prefab": {
+      "time": 1761810046226.922,
+      "uuid": "1a1850ff-ed38-494e-87ac-518ffc612113"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Surround.prefab": {
+      "time": 1761724510098.6516,
+      "uuid": "20cf0156-2993-4a4b-8a6b-3a4d621ce9cf"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Sword.prefab": {
+      "time": 1761725133972.5776,
+      "uuid": "9694a47d-777a-47d5-868d-b93f027aa28e"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\weapon_arrowheaad.prefab": {
+      "time": 1760602984237.0005,
+      "uuid": "818041bd-4f58-4704-80c8-3568a81abf75"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene\\battle.scene": {
+      "time": 1774347178047.6167,
+      "uuid": "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene\\start.scene": {
+      "time": 1767945747268.0596,
+      "uuid": "e327fdd3-ca25-415f-b895-e5f412c9e85f"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\dead0.png": {
+      "time": 1756977637535.6885,
+      "uuid": "aea44ef6-c360-4b60-83db-263a61d13526"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\dead1.png": {
+      "time": 1756977637542.7332,
+      "uuid": "c53b3e3a-f9a7-40f4-b87b-34eb970ce816"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run0.png": {
+      "time": 1756977637477.6814,
+      "uuid": "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run1.png": {
+      "time": 1756977637483.3074,
+      "uuid": "c7185253-8f46-45b6-a93e-17f65dc87509"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run2.png": {
+      "time": 1756977637489.2952,
+      "uuid": "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run3.png": {
+      "time": 1756977637495.3105,
+      "uuid": "cd36f408-1055-4a76-a55d-073f38bfc0c4"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run4.png": {
+      "time": 1756977637501.124,
+      "uuid": "19af67c7-4593-4481-a6f9-233e568801cf"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run5.png": {
+      "time": 1756977637506.267,
+      "uuid": "de2c5d27-3719-4ae9-8306-2728c7609dcf"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run6.png": {
+      "time": 1756977637512.0972,
+      "uuid": "386c6ffa-dcf8-4f00-9a46-cc6300c26e66"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\stand0.png": {
+      "time": 1756977637518.1045,
+      "uuid": "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\stand1.png": {
+      "time": 1756977637523.4458,
+      "uuid": "c2039067-1d98-4443-b5ac-de60e66985cf"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\stand2.png": {
+      "time": 1756977637529.703,
+      "uuid": "c999952a-3e5d-4952-94c9-061b01d1b900"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon\\Props_rotate.png": {
+      "time": 1757140208094.694,
+      "uuid": "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon\\Props_x.png": {
+      "time": 1757140208083.689,
+      "uuid": "439987a4-d85f-4035-8e6e-6488d5dbfd83"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon\\Props_y.png": {
+      "time": 1757140349465.1777,
+      "uuid": "b029ce84-14ed-40a8-8218-bf7c27aae141"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx": {
+      "time": 1760341685548.782,
+      "uuid": "00362097-1581-4a1a-b7b1-8e7e7f3e82e4"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled.tmx": {
+      "time": 1760341681827.698,
+      "uuid": "59a2ded8-aae9-4d36-b809-585720e2f8ce"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png": {
+      "time": 1469766180000,
+      "uuid": "7b1f60a0-52cb-4e08-a315-6e18913e7ce0"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\Joystick.png": {
+      "time": 1563647341675.8733,
+      "uuid": "e5a1cbef-0956-473e-8f55-99b97cc51b0a"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\JoystickPack Preview.png": {
+      "time": 1563647294995.6626,
+      "uuid": "a09bbcba-6976-4522-aac6-d684ef0f88ab"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\JoystickPack.png": {
+      "time": 1563647294993.6677,
+      "uuid": "62069a2d-6177-4ac6-be9e-6615d87cdbc4"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\LargeHandleFilled.png": {
+      "time": 1563647341722.7476,
+      "uuid": "2e66cb1b-9045-4384-8ec3-6c85094deb15"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\LargeHandleFilledGrey.png": {
+      "time": 1563647341724.7427,
+      "uuid": "015d943e-c8f2-4c87-89f3-dd6a8b79b905"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\SmallHandle.png": {
+      "time": 1563647341674.8755,
+      "uuid": "feef6985-65e9-49fe-9199-2178f1e7d893"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\SmallHandleFilledGrey.png": {
+      "time": 1563647341729.7302,
+      "uuid": "c097c59c-a690-4b3e-ba77-a8605810f094"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\JoystickSplitted.png": {
+      "time": 1563647341683.8518,
+      "uuid": "27da4e42-ee66-4721-b27e-9a186b916cf3"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\SmallHandleFilled.png": {
+      "time": 1563647341677.9,
+      "uuid": "29f8b334-521e-4837-ada3-b3d637800a23"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-0.png": {
+      "time": 1760345866165.367,
+      "uuid": "79da21ff-439b-4b9f-a44e-053967e14dfd"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-1.png": {
+      "time": 1760345866173.3677,
+      "uuid": "20d83a95-2b0d-4628-86c1-05581ca59078"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-2.png": {
+      "time": 1760345866191.3728,
+      "uuid": "bf0a3490-0115-4a7c-b33e-407254964804"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-3.png": {
+      "time": 1760345866199.3691,
+      "uuid": "cf463ade-df85-436e-bc17-e9d042b2bf91"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-4.png": {
+      "time": 1760345866209.3733,
+      "uuid": "59325fbc-86ef-4e48-9968-930e467cc70d"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-dead.png": {
+      "time": 1760345866218.3713,
+      "uuid": "5009b924-5730-4436-a86d-21b0c70afc89"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\DamageText.prefab.meta": {
+      "time": 1760521099197.513
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\animations\\idle.anim.meta": {
+      "time": 1757583584344.1628
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\JuniorMonster.prefab.meta": {
+      "time": 1760581125785.1953
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Surround.prefab.meta": {
+      "time": 1761635681572.6438
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Sword.prefab.meta": {
+      "time": 1761554661939.4768
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene\\start.scene.meta": {
+      "time": 1767943913108.5015
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\weapon_arrowheaad.prefab.meta": {
+      "time": 1760594368975.158
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene\\battle.scene.meta": {
+      "time": 1757570460904.348
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\dead0.png.meta": {
+      "time": 1757583756971.7817
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\dead1.png.meta": {
+      "time": 1757583756955.7812
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run1.png.meta": {
+      "time": 1757583756958.7847
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run0.png.meta": {
+      "time": 1757583756950.7852
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run2.png.meta": {
+      "time": 1757583756964.7817
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run3.png.meta": {
+      "time": 1757583757016.7874
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run4.png.meta": {
+      "time": 1757583757019.7864
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run6.png.meta": {
+      "time": 1757583757028.7864
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\run5.png.meta": {
+      "time": 1757583757011.785
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\stand0.png.meta": {
+      "time": 1757583757025.787
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\stand1.png.meta": {
+      "time": 1757583757065.7888
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\stand2.png.meta": {
+      "time": 1757583757071.789
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx.meta": {
+      "time": 1760339105629.909
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon\\Props_rotate.png.meta": {
+      "time": 1761554595240.86
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon\\Props_x.png.meta": {
+      "time": 1760594311594.9534
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled.tmx.meta": {
+      "time": 1760339105641.235
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\weapon\\Props_y.png.meta": {
+      "time": 1760594311591.4724
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\Joystick.png.meta": {
+      "time": 1757572372360.6313
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png.meta": {
+      "time": 1760341894305.5515
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\LargeHandleFilled.png.meta": {
+      "time": 1757572372355.6265
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\JoystickPack Preview.png.meta": {
+      "time": 1757572372373.3855
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\JoystickPack.png.meta": {
+      "time": 1757572372377.4521
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\LargeHandleFilledGrey.png.meta": {
+      "time": 1757572372575.1694
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\SmallHandle.png.meta": {
+      "time": 1757572372562.965
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\operation\\SmallHandleFilledGrey.png.meta": {
+      "time": 1757572372564.966
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\SmallHandleFilled.png.meta": {
+      "time": 1757573122468.6958
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI\\Joystick\\JoystickSplitted.png.meta": {
+      "time": 1757573122478.694
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-0.png.meta": {
+      "time": 1760346002000.0862
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-1.png.meta": {
+      "time": 1760346001997.086
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-3.png.meta": {
+      "time": 1760346002009.0886
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-2.png.meta": {
+      "time": 1760346002003.0884
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-4.png.meta": {
+      "time": 1760346001993.0857
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\npc\\level1\\Enemy-dead.png.meta": {
+      "time": 1760346002035.0884
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\FireballProjectile.ts.meta": {
+      "time": 1773813032509.642
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\FireballProjectile.ts": {
+      "time": 1774349000700.0415,
+      "uuid": "3d134536-fa2f-4b51-8354-d34c2a0b14ab"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config.meta": {
+      "time": 1773854808959.0486
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config": {
+      "time": 1774347837973.6465,
+      "uuid": "f0872200-8aa6-4da1-b3f1-6c55fa57fcc0"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\BattleConfig.ts.meta": {
+      "time": 1774249352554.031
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\MonsterConfig.ts.meta": {
+      "time": 1774249352554.533
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\PlayerConfig.ts.meta": {
+      "time": 1774249352556.5356
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\WeaponConfig.ts.meta": {
+      "time": 1774249352556.5356
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\BattleConfig.ts": {
+      "time": 1774349057027.3433,
+      "uuid": "4a33e338-6cd7-4db6-845d-164d93d60793"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\MonsterConfig.ts": {
+      "time": 1774367967099.458,
+      "uuid": "799dd4e7-eaf4-4314-b132-8a9370d12e0c"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\PlayerConfig.ts": {
+      "time": 1774347661689.2976,
+      "uuid": "4877872e-f843-425a-b819-1c89920ef78d"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\WeaponConfig.ts": {
+      "time": 1774367935162.1453,
+      "uuid": "59e07d70-e1f6-418c-95b5-7eb8e54baf21"
+    }
+  },
+  "missing": {
+    "95c9c7fc-29dd-40ed-857e-48d1dadc120f": {
+      "path": "D:\\wxgame\\momochuji\\assets\\scene.scene",
+      "time": 1757569928042.1677,
+      "removeTime": 1757570452526
+    },
+    "9a7f0eb2-98c0-4b9f-b749-bbd59c9f9a79": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\prefab\\Joystick.prefab",
+      "time": 1757572466091.0393,
+      "removeTime": 1757573028410
+    },
+    "79767b9d-ce1d-4cde-add3-e51ed4db8b12": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\operation\\JoystickSplitted.png",
+      "time": 1563647341683.8518,
+      "removeTime": 1757573122390
+    },
+    "7204c056-4e59-400c-8601-08107a37c214": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\operation\\SmallHandleFilled.png",
+      "time": 1563647341677.9,
+      "removeTime": 1757573122391
+    },
+    "49662dec-9c40-44d1-9cdf-bb5578be9258": {
+      "path": "D:\\wxgame\\momochuji\\assets\\anima",
+      "time": 1757583337899.839,
+      "removeTime": 1757583359089
+    },
+    "b49e2ed8-1648-44ad-80de-7cfd6a477a89": {
+      "path": "D:\\wxgame\\momochuji\\assets\\animations\\idle.anim",
+      "time": 1757663452025.2588,
+      "removeTime": 1757663560463
+    },
+    "6394791a-5ac3-427b-bf70-d6a5ad2aa416": {
+      "path": "D:\\wxgame\\momochuji\\assets\\TiledMap\\map1.tmx",
+      "time": 1760327565806.157,
+      "removeTime": 1760334784736
+    },
+    "8db71684-85aa-4b19-8973-b9c5e3fb3d33": {
+      "path": "D:\\wxgame\\momochuji\\assets\\TiledMap\\tile.tsx",
+      "time": 1760327524455.3757,
+      "removeTime": 1760334790482
+    },
+    "59a2ded8-aae9-4d36-b809-585720e2f8ce": {
+      "path": "D:\\wxgame\\momochuji\\assets\\TiledMap\\tiled.tmx",
+      "time": 1760339116265.9973,
+      "removeTime": 1760339915942
+    },
+    "679f3595-0128-4374-a647-4d66768544f9": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tmx",
+      "time": 1760339673107.2288,
+      "removeTime": 1760339866144
+    },
+    "41acb265-f9eb-47b9-9a92-abfac95f09b4": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tiled.tmx",
+      "time": 1760339116265.9973,
+      "removeTime": 1760339880291
+    },
+    "e9829a5d-7677-4e0c-b3f7-6653fefbb14a": {
+      "path": "D:\\wxgame\\momochuji\\assets\\TiledMap",
+      "time": 1760339673109.2278,
+      "removeTime": 1760339915942
+    },
+    "00362097-1581-4a1a-b7b1-8e7e7f3e82e4": {
+      "path": "D:\\wxgame\\momochuji\\assets\\TiledMap\\tile.tsx",
+      "time": 1760334967806.602,
+      "removeTime": 1760339915942
+    },
+    "b29aee33-4d15-4511-a26a-6c7139094a22": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tmx",
+      "time": 1760340607378.0415,
+      "removeTime": 1760341902621
+    },
+    "8d5642f2-bc6f-4ca5-a52f-e302441fc1e9": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tsx",
+      "time": 1760340743425.625,
+      "removeTime": 1760341047130
+    },
+    "63735cef-dd85-4178-a53c-4d376c4f6580": {
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png",
+      "time": 1469766180000,
+      "removeTime": 1760341053823
+    },
+    "b7afcf7c-b53a-48bf-bb53-31276b85a3db": {
+      "path": "D:\\wxgame\\momochuji\\assets\\resources\\Img",
+      "time": 1760327414811.7346,
+      "removeTime": 1760341117126
+    },
+    "a19b19b3-cbdf-4344-a932-498cda7fac9c": {
+      "path": "D:\\wxgame\\momochuji\\assets\\resources\\Img\\towerDefense_tilesheet.png",
+      "time": 1469766180000,
+      "removeTime": 1760341117127
+    },
+    "05144d05-5dfb-4425-9811-a8f4d5e79485": {
+      "path": "D:\\wxgame\\momochuji\\assets\\resources",
+      "time": 1760341117007.307,
+      "removeTime": 1760341121949
+    },
+    "b8f111e1-410d-483b-ba65-bc8339035106": {
+      "path": "D:\\wxgame\\momochuji\\assets\\Scripts\\folder",
+      "time": 1760345334391.0068,
+      "removeTime": 1760345373062
+    },
+    "54a2ab3d-911f-42cb-9eb0-932126b3e558": {
+      "path": "D:\\wxgame\\momochuji\\assets\\resources\\junior.ts",
+      "time": 1760513906022.5286,
+      "removeTime": 1760579704120
+    },
+    "6cc2e712-3bb4-48b1-ae35-db0d8c800e08": {
+      "path": "D:\\wxgame\\momochuji\\assets\\resources\\JuniorMonster1.prefab",
+      "time": 1760581120260.0403,
+      "removeTime": 1760581245504
+    },
+    "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a": {
+      "path": "D:\\wxgame\\momochuji\\assets\\battle.scene",
+      "time": 1761793039286.0083,
+      "removeTime": 1767943895496
+    },
+    "2fb1605f-b8b3-4781-9f3d-2b3e030e7086": {
+      "path": "D:\\wxgame\\momochuji\\assets\\Scripts\\ResUtil.ts",
+      "time": 1761817541652.812,
+      "removeTime": 1773809560590
+    },
+    "c68efcb0-562e-4f47-9da4-15233e77b0e4": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\Scripts\\LightningProjectile.ts",
+      "time": 1774275722560.6367,
+      "removeTime": 1774276494242
+    },
+    "8bbfb0cf-0923-4e64-9238-b06d3559d85c": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\Scripts\\ChainLightningProjectile.ts",
+      "time": 1774277571269.3499,
+      "removeTime": 1774277745046
+    },
+    "732fccfe-cb8e-47ee-b06b-c4d9b13baf7d": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\LevelConfig.ts",
+      "time": 1773854027111.599,
+      "removeTime": 1774349102120
+    }
+  }
+}

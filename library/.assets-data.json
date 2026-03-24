@@ -1,0 +1,1273 @@
+{
+  "95c9c7fc-29dd-40ed-857e-48d1dadc120f": {
+    "url": "db://assets/scene.scene",
+    "value": {},
+    "versionCode": 1
+  },
+  "7cfc156a-42c5-4bf5-87fe-c73c582d8d68": {
+    "url": "db://assets/scene",
+    "value": {},
+    "versionCode": 1
+  },
+  "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a": {
+    "url": "db://assets/scene/battle.scene",
+    "value": {
+      "depends": [
+        "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+        "59a2ded8-aae9-4d36-b809-585720e2f8ce",
+        "27da4e42-ee66-4721-b27e-9a186b916cf3@f9941",
+        "29f8b334-521e-4837-ada3-b3d637800a23@f9941",
+        "57520716-48c8-4a19-8acf-41c9f8777fb0@f9941",
+        "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@f9941",
+        "c2039067-1d98-4443-b5ac-de60e66985cf@f9941",
+        "c999952a-3e5d-4952-94c9-061b01d1b900@f9941",
+        "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a@f9941",
+        "c7185253-8f46-45b6-a93e-17f65dc87509@f9941",
+        "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d@f9941",
+        "cd36f408-1055-4a76-a55d-073f38bfc0c4@f9941",
+        "19af67c7-4593-4481-a6f9-233e568801cf@f9941",
+        "de2c5d27-3719-4ae9-8306-2728c7609dcf@f9941",
+        "386c6ffa-dcf8-4f00-9a46-cc6300c26e66@f9941"
+      ],
+      "dependScripts": [
+        "d7253f2d-14fa-4c3e-8a90-2b586c868fb2",
+        "adbac7e2-81b6-4d17-8284-357914d2ad50",
+        "681020b2-d4d5-4d88-9444-fa8c2bfdebb8",
+        "659ad14a-d779-4b5b-9e43-74976e6dadfa"
+      ]
+    },
+    "versionCode": 1
+  },
+  "adbaebff-41a0-4cd2-b957-a0aa00287084": {
+    "url": "db://assets/res",
+    "value": {},
+    "versionCode": 1
+  },
+  "7b7465fd-ca0c-432c-8c86-fb18db8d5a51": {
+    "url": "db://assets/res/operation",
+    "value": {},
+    "versionCode": 1
+  },
+  "e5a1cbef-0956-473e-8f55-99b97cc51b0a": {
+    "url": "db://assets/res/operation/Joystick.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a09bbcba-6976-4522-aac6-d684ef0f88ab": {
+    "url": "db://assets/res/operation/JoystickPack Preview.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "62069a2d-6177-4ac6-be9e-6615d87cdbc4": {
+    "url": "db://assets/res/operation/JoystickPack.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "79767b9d-ce1d-4cde-add3-e51ed4db8b12": {
+    "url": "db://assets/res/operation/JoystickSplitted.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "2e66cb1b-9045-4384-8ec3-6c85094deb15": {
+    "url": "db://assets/res/operation/LargeHandleFilled.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a09bbcba-6976-4522-aac6-d684ef0f88ab@6c48a": {
+    "url": "db://assets/res/operation/JoystickPack Preview.png@6c48a",
+    "value": {
+      "depends": [
+        "a09bbcba-6976-4522-aac6-d684ef0f88ab"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2e66cb1b-9045-4384-8ec3-6c85094deb15@6c48a": {
+    "url": "db://assets/res/operation/LargeHandleFilled.png@6c48a",
+    "value": {
+      "depends": [
+        "2e66cb1b-9045-4384-8ec3-6c85094deb15"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e5a1cbef-0956-473e-8f55-99b97cc51b0a@6c48a": {
+    "url": "db://assets/res/operation/Joystick.png@6c48a",
+    "value": {
+      "depends": [
+        "e5a1cbef-0956-473e-8f55-99b97cc51b0a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "62069a2d-6177-4ac6-be9e-6615d87cdbc4@6c48a": {
+    "url": "db://assets/res/operation/JoystickPack.png@6c48a",
+    "value": {
+      "depends": [
+        "62069a2d-6177-4ac6-be9e-6615d87cdbc4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "79767b9d-ce1d-4cde-add3-e51ed4db8b12@6c48a": {
+    "url": "db://assets/res/operation/JoystickSplitted.png@6c48a",
+    "value": {
+      "depends": [
+        "79767b9d-ce1d-4cde-add3-e51ed4db8b12"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2e66cb1b-9045-4384-8ec3-6c85094deb15@f9941": {
+    "url": "db://assets/res/operation/LargeHandleFilled.png@f9941",
+    "value": {
+      "depends": [
+        "2e66cb1b-9045-4384-8ec3-6c85094deb15@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e5a1cbef-0956-473e-8f55-99b97cc51b0a@f9941": {
+    "url": "db://assets/res/operation/Joystick.png@f9941",
+    "value": {
+      "depends": [
+        "e5a1cbef-0956-473e-8f55-99b97cc51b0a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "015d943e-c8f2-4c87-89f3-dd6a8b79b905": {
+    "url": "db://assets/res/operation/LargeHandleFilledGrey.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "feef6985-65e9-49fe-9199-2178f1e7d893": {
+    "url": "db://assets/res/operation/SmallHandle.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a09bbcba-6976-4522-aac6-d684ef0f88ab@f9941": {
+    "url": "db://assets/res/operation/JoystickPack Preview.png@f9941",
+    "value": {
+      "depends": [
+        "a09bbcba-6976-4522-aac6-d684ef0f88ab@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "62069a2d-6177-4ac6-be9e-6615d87cdbc4@f9941": {
+    "url": "db://assets/res/operation/JoystickPack.png@f9941",
+    "value": {
+      "depends": [
+        "62069a2d-6177-4ac6-be9e-6615d87cdbc4@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "79767b9d-ce1d-4cde-add3-e51ed4db8b12@f9941": {
+    "url": "db://assets/res/operation/JoystickSplitted.png@f9941",
+    "value": {
+      "depends": [
+        "79767b9d-ce1d-4cde-add3-e51ed4db8b12@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7204c056-4e59-400c-8601-08107a37c214": {
+    "url": "db://assets/res/operation/SmallHandleFilled.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "c097c59c-a690-4b3e-ba77-a8605810f094": {
+    "url": "db://assets/res/operation/SmallHandleFilledGrey.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "feef6985-65e9-49fe-9199-2178f1e7d893@6c48a": {
+    "url": "db://assets/res/operation/SmallHandle.png@6c48a",
+    "value": {
+      "depends": [
+        "feef6985-65e9-49fe-9199-2178f1e7d893"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c097c59c-a690-4b3e-ba77-a8605810f094@6c48a": {
+    "url": "db://assets/res/operation/SmallHandleFilledGrey.png@6c48a",
+    "value": {
+      "depends": [
+        "c097c59c-a690-4b3e-ba77-a8605810f094"
+      ]
+    },
+    "versionCode": 1
+  },
+  "015d943e-c8f2-4c87-89f3-dd6a8b79b905@6c48a": {
+    "url": "db://assets/res/operation/LargeHandleFilledGrey.png@6c48a",
+    "value": {
+      "depends": [
+        "015d943e-c8f2-4c87-89f3-dd6a8b79b905"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7204c056-4e59-400c-8601-08107a37c214@6c48a": {
+    "url": "db://assets/res/operation/SmallHandleFilled.png@6c48a",
+    "value": {
+      "depends": [
+        "7204c056-4e59-400c-8601-08107a37c214"
+      ]
+    },
+    "versionCode": 1
+  },
+  "feef6985-65e9-49fe-9199-2178f1e7d893@f9941": {
+    "url": "db://assets/res/operation/SmallHandle.png@f9941",
+    "value": {
+      "depends": [
+        "feef6985-65e9-49fe-9199-2178f1e7d893@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c097c59c-a690-4b3e-ba77-a8605810f094@f9941": {
+    "url": "db://assets/res/operation/SmallHandleFilledGrey.png@f9941",
+    "value": {
+      "depends": [
+        "c097c59c-a690-4b3e-ba77-a8605810f094@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7204c056-4e59-400c-8601-08107a37c214@f9941": {
+    "url": "db://assets/res/operation/SmallHandleFilled.png@f9941",
+    "value": {
+      "depends": [
+        "7204c056-4e59-400c-8601-08107a37c214@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "015d943e-c8f2-4c87-89f3-dd6a8b79b905@f9941": {
+    "url": "db://assets/res/operation/LargeHandleFilledGrey.png@f9941",
+    "value": {
+      "depends": [
+        "015d943e-c8f2-4c87-89f3-dd6a8b79b905@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8776ea30-bf78-4720-9a62-5aa0f31f431d": {
+    "url": "db://assets/res/prefab",
+    "value": {},
+    "versionCode": 1
+  },
+  "9a7f0eb2-98c0-4b9f-b749-bbd59c9f9a79": {
+    "url": "db://assets/res/prefab/Joystick.prefab",
+    "value": {},
+    "versionCode": 1
+  },
+  "cddb2b27-773d-4c0f-85ce-a52d1c0f8a6a": {
+    "url": "db://assets/AssetsPackage",
+    "value": {},
+    "versionCode": 1
+  },
+  "c1407acd-5f9b-414d-8194-a5385143d835": {
+    "url": "db://assets/AssetsPackage/GUI",
+    "value": {},
+    "versionCode": 1
+  },
+  "36753490-4637-4286-8ba6-7684a1c47f9f": {
+    "url": "db://assets/AssetsPackage/GUI/Joystick",
+    "value": {},
+    "versionCode": 1
+  },
+  "27da4e42-ee66-4721-b27e-9a186b916cf3": {
+    "url": "db://assets/AssetsPackage/GUI/Joystick/JoystickSplitted.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "29f8b334-521e-4837-ada3-b3d637800a23": {
+    "url": "db://assets/AssetsPackage/GUI/Joystick/SmallHandleFilled.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "29f8b334-521e-4837-ada3-b3d637800a23@6c48a": {
+    "url": "db://assets/AssetsPackage/GUI/Joystick/SmallHandleFilled.png@6c48a",
+    "value": {
+      "depends": [
+        "29f8b334-521e-4837-ada3-b3d637800a23"
+      ]
+    },
+    "versionCode": 1
+  },
+  "27da4e42-ee66-4721-b27e-9a186b916cf3@6c48a": {
+    "url": "db://assets/AssetsPackage/GUI/Joystick/JoystickSplitted.png@6c48a",
+    "value": {
+      "depends": [
+        "27da4e42-ee66-4721-b27e-9a186b916cf3"
+      ]
+    },
+    "versionCode": 1
+  },
+  "29f8b334-521e-4837-ada3-b3d637800a23@f9941": {
+    "url": "db://assets/AssetsPackage/GUI/Joystick/SmallHandleFilled.png@f9941",
+    "value": {
+      "depends": [
+        "29f8b334-521e-4837-ada3-b3d637800a23@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "27da4e42-ee66-4721-b27e-9a186b916cf3@f9941": {
+    "url": "db://assets/AssetsPackage/GUI/Joystick/JoystickSplitted.png@f9941",
+    "value": {
+      "depends": [
+        "27da4e42-ee66-4721-b27e-9a186b916cf3@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7d9d65af-00a8-4aef-9eb8-2276ae2cd0df": {
+    "url": "db://assets/Scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "adbac7e2-81b6-4d17-8284-357914d2ad50": {
+    "url": "db://assets/Scripts/Joystick.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "49662dec-9c40-44d1-9cdf-bb5578be9258": {
+    "url": "db://assets/animations",
+    "value": {},
+    "versionCode": 1
+  },
+  "b49e2ed8-1648-44ad-80de-7cfd6a477a89": {
+    "url": "db://assets/animations/idle.anim",
+    "value": {
+      "depends": [
+        "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@f9941",
+        "c2039067-1d98-4443-b5ac-de60e66985cf@f9941",
+        "c999952a-3e5d-4952-94c9-061b01d1b900@f9941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dde75832-61eb-4245-afd8-e6eab39b1293": {
+    "url": "db://assets/image",
+    "value": {},
+    "versionCode": 1
+  },
+  "fc735283-a5d9-4da4-a213-eca19ac8d5a1": {
+    "url": "db://assets/image/payer",
+    "value": {},
+    "versionCode": 1
+  },
+  "aea44ef6-c360-4b60-83db-263a61d13526": {
+    "url": "db://assets/image/payer/dead0.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c53b3e3a-f9a7-40f4-b87b-34eb970ce816": {
+    "url": "db://assets/image/payer/dead1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a": {
+    "url": "db://assets/image/payer/run0.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c7185253-8f46-45b6-a93e-17f65dc87509": {
+    "url": "db://assets/image/payer/run1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d": {
+    "url": "db://assets/image/payer/run2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c53b3e3a-f9a7-40f4-b87b-34eb970ce816@6c48a": {
+    "url": "db://assets/image/payer/dead1.png@6c48a",
+    "value": {
+      "depends": [
+        "c53b3e3a-f9a7-40f4-b87b-34eb970ce816"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c7185253-8f46-45b6-a93e-17f65dc87509@6c48a": {
+    "url": "db://assets/image/payer/run1.png@6c48a",
+    "value": {
+      "depends": [
+        "c7185253-8f46-45b6-a93e-17f65dc87509"
+      ]
+    },
+    "versionCode": 1
+  },
+  "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a@6c48a": {
+    "url": "db://assets/image/payer/run0.png@6c48a",
+    "value": {
+      "depends": [
+        "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d@6c48a": {
+    "url": "db://assets/image/payer/run2.png@6c48a",
+    "value": {
+      "depends": [
+        "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "aea44ef6-c360-4b60-83db-263a61d13526@6c48a": {
+    "url": "db://assets/image/payer/dead0.png@6c48a",
+    "value": {
+      "depends": [
+        "aea44ef6-c360-4b60-83db-263a61d13526"
+      ]
+    },
+    "versionCode": 1
+  },
+  "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a@f9941": {
+    "url": "db://assets/image/payer/run0.png@f9941",
+    "value": {
+      "depends": [
+        "42ab91c6-d9d1-4c54-8fa3-8e0166f1851a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cd36f408-1055-4a76-a55d-073f38bfc0c4": {
+    "url": "db://assets/image/payer/run3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c53b3e3a-f9a7-40f4-b87b-34eb970ce816@f9941": {
+    "url": "db://assets/image/payer/dead1.png@f9941",
+    "value": {
+      "depends": [
+        "c53b3e3a-f9a7-40f4-b87b-34eb970ce816@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c7185253-8f46-45b6-a93e-17f65dc87509@f9941": {
+    "url": "db://assets/image/payer/run1.png@f9941",
+    "value": {
+      "depends": [
+        "c7185253-8f46-45b6-a93e-17f65dc87509@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "19af67c7-4593-4481-a6f9-233e568801cf": {
+    "url": "db://assets/image/payer/run4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "de2c5d27-3719-4ae9-8306-2728c7609dcf": {
+    "url": "db://assets/image/payer/run5.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d@f9941": {
+    "url": "db://assets/image/payer/run2.png@f9941",
+    "value": {
+      "depends": [
+        "a7805ceb-611d-4b0a-b04a-2fb0a8bb228d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "386c6ffa-dcf8-4f00-9a46-cc6300c26e66": {
+    "url": "db://assets/image/payer/run6.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "aea44ef6-c360-4b60-83db-263a61d13526@f9941": {
+    "url": "db://assets/image/payer/dead0.png@f9941",
+    "value": {
+      "depends": [
+        "aea44ef6-c360-4b60-83db-263a61d13526@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf": {
+    "url": "db://assets/image/payer/stand0.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "de2c5d27-3719-4ae9-8306-2728c7609dcf@6c48a": {
+    "url": "db://assets/image/payer/run5.png@6c48a",
+    "value": {
+      "depends": [
+        "de2c5d27-3719-4ae9-8306-2728c7609dcf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cd36f408-1055-4a76-a55d-073f38bfc0c4@6c48a": {
+    "url": "db://assets/image/payer/run3.png@6c48a",
+    "value": {
+      "depends": [
+        "cd36f408-1055-4a76-a55d-073f38bfc0c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "19af67c7-4593-4481-a6f9-233e568801cf@6c48a": {
+    "url": "db://assets/image/payer/run4.png@6c48a",
+    "value": {
+      "depends": [
+        "19af67c7-4593-4481-a6f9-233e568801cf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "386c6ffa-dcf8-4f00-9a46-cc6300c26e66@6c48a": {
+    "url": "db://assets/image/payer/run6.png@6c48a",
+    "value": {
+      "depends": [
+        "386c6ffa-dcf8-4f00-9a46-cc6300c26e66"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@6c48a": {
+    "url": "db://assets/image/payer/stand0.png@6c48a",
+    "value": {
+      "depends": [
+        "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "de2c5d27-3719-4ae9-8306-2728c7609dcf@f9941": {
+    "url": "db://assets/image/payer/run5.png@f9941",
+    "value": {
+      "depends": [
+        "de2c5d27-3719-4ae9-8306-2728c7609dcf@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c2039067-1d98-4443-b5ac-de60e66985cf": {
+    "url": "db://assets/image/payer/stand1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cd36f408-1055-4a76-a55d-073f38bfc0c4@f9941": {
+    "url": "db://assets/image/payer/run3.png@f9941",
+    "value": {
+      "depends": [
+        "cd36f408-1055-4a76-a55d-073f38bfc0c4@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "19af67c7-4593-4481-a6f9-233e568801cf@f9941": {
+    "url": "db://assets/image/payer/run4.png@f9941",
+    "value": {
+      "depends": [
+        "19af67c7-4593-4481-a6f9-233e568801cf@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c999952a-3e5d-4952-94c9-061b01d1b900": {
+    "url": "db://assets/image/payer/stand2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@f9941": {
+    "url": "db://assets/image/payer/stand0.png@f9941",
+    "value": {
+      "depends": [
+        "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "386c6ffa-dcf8-4f00-9a46-cc6300c26e66@f9941": {
+    "url": "db://assets/image/payer/run6.png@f9941",
+    "value": {
+      "depends": [
+        "386c6ffa-dcf8-4f00-9a46-cc6300c26e66@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c2039067-1d98-4443-b5ac-de60e66985cf@6c48a": {
+    "url": "db://assets/image/payer/stand1.png@6c48a",
+    "value": {
+      "depends": [
+        "c2039067-1d98-4443-b5ac-de60e66985cf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c999952a-3e5d-4952-94c9-061b01d1b900@6c48a": {
+    "url": "db://assets/image/payer/stand2.png@6c48a",
+    "value": {
+      "depends": [
+        "c999952a-3e5d-4952-94c9-061b01d1b900"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c2039067-1d98-4443-b5ac-de60e66985cf@f9941": {
+    "url": "db://assets/image/payer/stand1.png@f9941",
+    "value": {
+      "depends": [
+        "c2039067-1d98-4443-b5ac-de60e66985cf@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c999952a-3e5d-4952-94c9-061b01d1b900@f9941": {
+    "url": "db://assets/image/payer/stand2.png@f9941",
+    "value": {
+      "depends": [
+        "c999952a-3e5d-4952-94c9-061b01d1b900@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "681020b2-d4d5-4d88-9444-fa8c2bfdebb8": {
+    "url": "db://assets/Scripts/Player.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "659ad14a-d779-4b5b-9e43-74976e6dadfa": {
+    "url": "db://assets/Scripts/Battle.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "e9829a5d-7677-4e0c-b3f7-6653fefbb14a": {
+    "url": "db://assets/TiledMap",
+    "value": {},
+    "versionCode": 1
+  },
+  "6394791a-5ac3-427b-bf70-d6a5ad2aa416": {
+    "url": "db://assets/TiledMap/map1.tmx",
+    "value": {},
+    "versionCode": 1
+  },
+  "8db71684-85aa-4b19-8973-b9c5e3fb3d33": {
+    "url": "db://assets/TiledMap/tile.tsx",
+    "value": {},
+    "versionCode": 1
+  },
+  "05144d05-5dfb-4425-9811-a8f4d5e79485": {
+    "url": "db://assets/resources",
+    "value": {},
+    "versionCode": 1
+  },
+  "b7afcf7c-b53a-48bf-bb53-31276b85a3db": {
+    "url": "db://assets/resources/Img",
+    "value": {},
+    "versionCode": 1
+  },
+  "a19b19b3-cbdf-4344-a932-498cda7fac9c": {
+    "url": "db://assets/resources/Img/towerDefense_tilesheet.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "a19b19b3-cbdf-4344-a932-498cda7fac9c@6c48a": {
+    "url": "db://assets/resources/Img/towerDefense_tilesheet.png@6c48a",
+    "value": {
+      "depends": [
+        "a19b19b3-cbdf-4344-a932-498cda7fac9c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a19b19b3-cbdf-4344-a932-498cda7fac9c@f9941": {
+    "url": "db://assets/resources/Img/towerDefense_tilesheet.png@f9941",
+    "value": {
+      "depends": [
+        "a19b19b3-cbdf-4344-a932-498cda7fac9c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "59a2ded8-aae9-4d36-b809-585720e2f8ce": {
+    "url": "db://assets/res/map/tiled.tmx",
+    "value": {
+      "depends": [
+        "00362097-1581-4a1a-b7b1-8e7e7f3e82e4",
+        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@f9941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "00362097-1581-4a1a-b7b1-8e7e7f3e82e4": {
+    "url": "db://assets/res/map/tile.tsx",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b29aee33-4d15-4511-a26a-6c7139094a22": {
+    "url": "db://assets/res/map/tile.tmx",
+    "value": {},
+    "versionCode": 1
+  },
+  "51f9d765-c164-48e8-a0f5-c603770f1436": {
+    "url": "db://assets/res/map",
+    "value": {},
+    "versionCode": 1
+  },
+  "679f3595-0128-4374-a647-4d66768544f9": {
+    "url": "db://assets/res/map/tile.tmx",
+    "value": {},
+    "versionCode": 1
+  },
+  "41acb265-f9eb-47b9-9a92-abfac95f09b4": {
+    "url": "db://assets/res/map/tiled.tmx",
+    "value": {},
+    "versionCode": 1
+  },
+  "63735cef-dd85-4178-a53c-4d376c4f6580": {
+    "url": "db://assets/res/map/towerDefense_tilesheet.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "63735cef-dd85-4178-a53c-4d376c4f6580@6c48a": {
+    "url": "db://assets/res/map/towerDefense_tilesheet.png@6c48a",
+    "value": {
+      "depends": [
+        "63735cef-dd85-4178-a53c-4d376c4f6580"
+      ]
+    },
+    "versionCode": 1
+  },
+  "63735cef-dd85-4178-a53c-4d376c4f6580@f9941": {
+    "url": "db://assets/res/map/towerDefense_tilesheet.png@f9941",
+    "value": {
+      "depends": [
+        "63735cef-dd85-4178-a53c-4d376c4f6580@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8d5642f2-bc6f-4ca5-a52f-e302441fc1e9": {
+    "url": "db://assets/res/map/tile.tsx",
+    "value": {},
+    "versionCode": 1
+  },
+  "7b1f60a0-52cb-4e08-a315-6e18913e7ce0": {
+    "url": "db://assets/res/map/towerDefense_tilesheet.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@6c48a": {
+    "url": "db://assets/res/map/towerDefense_tilesheet.png@6c48a",
+    "value": {
+      "depends": [
+        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@f9941": {
+    "url": "db://assets/res/map/towerDefense_tilesheet.png@f9941",
+    "value": {
+      "depends": [
+        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e1fd39b3-75c5-4387-aa2b-7175840f8f6e": {
+    "url": "db://assets/Scripts/BattleContext.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "d7253f2d-14fa-4c3e-8a90-2b586c868fb2": {
+    "url": "db://assets/Scripts/Camera.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "b8f111e1-410d-483b-ba65-bc8339035106": {
+    "url": "db://assets/Scripts/Monsters",
+    "value": {},
+    "versionCode": 1
+  },
+  "54a2ab3d-911f-42cb-9eb0-932126b3e558": {
+    "url": "db://assets/resources/junior.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "be82aae8-f0fb-472f-9eaf-e830ab67985a": {
+    "url": "db://assets/image/npc",
+    "value": {},
+    "versionCode": 1
+  },
+  "360d17ab-9a61-442f-9c8f-c04af29f50ff": {
+    "url": "db://assets/image/npc/level1",
+    "value": {},
+    "versionCode": 1
+  },
+  "79da21ff-439b-4b9f-a44e-053967e14dfd": {
+    "url": "db://assets/image/npc/level1/Enemy-0.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "20d83a95-2b0d-4628-86c1-05581ca59078": {
+    "url": "db://assets/image/npc/level1/Enemy-1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bf0a3490-0115-4a7c-b33e-407254964804": {
+    "url": "db://assets/image/npc/level1/Enemy-2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "cf463ade-df85-436e-bc17-e9d042b2bf91": {
+    "url": "db://assets/image/npc/level1/Enemy-3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "59325fbc-86ef-4e48-9968-930e467cc70d": {
+    "url": "db://assets/image/npc/level1/Enemy-4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "59325fbc-86ef-4e48-9968-930e467cc70d@6c48a": {
+    "url": "db://assets/image/npc/level1/Enemy-4.png@6c48a",
+    "value": {
+      "depends": [
+        "59325fbc-86ef-4e48-9968-930e467cc70d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "79da21ff-439b-4b9f-a44e-053967e14dfd@6c48a": {
+    "url": "db://assets/image/npc/level1/Enemy-0.png@6c48a",
+    "value": {
+      "depends": [
+        "79da21ff-439b-4b9f-a44e-053967e14dfd"
+      ]
+    },
+    "versionCode": 1
+  },
+  "20d83a95-2b0d-4628-86c1-05581ca59078@6c48a": {
+    "url": "db://assets/image/npc/level1/Enemy-1.png@6c48a",
+    "value": {
+      "depends": [
+        "20d83a95-2b0d-4628-86c1-05581ca59078"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bf0a3490-0115-4a7c-b33e-407254964804@6c48a": {
+    "url": "db://assets/image/npc/level1/Enemy-2.png@6c48a",
+    "value": {
+      "depends": [
+        "bf0a3490-0115-4a7c-b33e-407254964804"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cf463ade-df85-436e-bc17-e9d042b2bf91@6c48a": {
+    "url": "db://assets/image/npc/level1/Enemy-3.png@6c48a",
+    "value": {
+      "depends": [
+        "cf463ade-df85-436e-bc17-e9d042b2bf91"
+      ]
+    },
+    "versionCode": 1
+  },
+  "59325fbc-86ef-4e48-9968-930e467cc70d@f9941": {
+    "url": "db://assets/image/npc/level1/Enemy-4.png@f9941",
+    "value": {
+      "depends": [
+        "59325fbc-86ef-4e48-9968-930e467cc70d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5009b924-5730-4436-a86d-21b0c70afc89": {
+    "url": "db://assets/image/npc/level1/Enemy-dead.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "20d83a95-2b0d-4628-86c1-05581ca59078@f9941": {
+    "url": "db://assets/image/npc/level1/Enemy-1.png@f9941",
+    "value": {
+      "depends": [
+        "20d83a95-2b0d-4628-86c1-05581ca59078@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "79da21ff-439b-4b9f-a44e-053967e14dfd@f9941": {
+    "url": "db://assets/image/npc/level1/Enemy-0.png@f9941",
+    "value": {
+      "depends": [
+        "79da21ff-439b-4b9f-a44e-053967e14dfd@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bf0a3490-0115-4a7c-b33e-407254964804@f9941": {
+    "url": "db://assets/image/npc/level1/Enemy-2.png@f9941",
+    "value": {
+      "depends": [
+        "bf0a3490-0115-4a7c-b33e-407254964804@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "cf463ade-df85-436e-bc17-e9d042b2bf91@f9941": {
+    "url": "db://assets/image/npc/level1/Enemy-3.png@f9941",
+    "value": {
+      "depends": [
+        "cf463ade-df85-436e-bc17-e9d042b2bf91@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5009b924-5730-4436-a86d-21b0c70afc89@6c48a": {
+    "url": "db://assets/image/npc/level1/Enemy-dead.png@6c48a",
+    "value": {
+      "depends": [
+        "5009b924-5730-4436-a86d-21b0c70afc89"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5009b924-5730-4436-a86d-21b0c70afc89@f9941": {
+    "url": "db://assets/image/npc/level1/Enemy-dead.png@f9941",
+    "value": {
+      "depends": [
+        "5009b924-5730-4436-a86d-21b0c70afc89@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "58363027-8314-4803-9c8b-69faaceb682e": {
+    "url": "db://assets/Scripts/Constant.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "06998c6d-06fe-4b0a-95a7-7f82184887ac": {
+    "url": "db://assets/resources",
+    "value": {},
+    "versionCode": 1
+  },
+  "4d7eac00-f2ab-4d48-af2c-d093c6bf51b7": {
+    "url": "db://assets/resources/DamageText.prefab",
+    "value": {
+      "depends": [],
+      "dependScripts": []
+    },
+    "versionCode": 1
+  },
+  "f02245fa-4c84-47ac-8dfb-32e66f570a58": {
+    "url": "db://assets/Scripts/Util.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "247bfcf4-ae47-450c-8ec2-b2fb8543096d": {
+    "url": "db://assets/Scripts/JuniorMonster.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "6cc2e712-3bb4-48b1-ae35-db0d8c800e08": {
+    "url": "db://assets/resources/JuniorMonster1.prefab",
+    "value": {},
+    "versionCode": 1
+  },
+  "1a1850ff-ed38-494e-87ac-518ffc612113": {
+    "url": "db://assets/resources/JuniorMonster.prefab",
+    "value": {
+      "depends": [
+        "57520716-48c8-4a19-8acf-41c9f8777fb0@f9941",
+        "cf463ade-df85-436e-bc17-e9d042b2bf91@f9941",
+        "79da21ff-439b-4b9f-a44e-053967e14dfd@f9941",
+        "20d83a95-2b0d-4628-86c1-05581ca59078@f9941",
+        "bf0a3490-0115-4a7c-b33e-407254964804@f9941",
+        "59325fbc-86ef-4e48-9968-930e467cc70d@f9941",
+        "5009b924-5730-4436-a86d-21b0c70afc89@f9941"
+      ],
+      "dependScripts": [
+        "247bfcf4-ae47-450c-8ec2-b2fb8543096d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ffa2aae1-a34c-4a1f-b8eb-0d4f8754eb65": {
+    "url": "db://assets/image/weapon",
+    "value": {},
+    "versionCode": 1
+  },
+  "439987a4-d85f-4035-8e6e-6488d5dbfd83": {
+    "url": "db://assets/image/weapon/Props_x.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b029ce84-14ed-40a8-8218-bf7c27aae141": {
+    "url": "db://assets/image/weapon/Props_y.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b029ce84-14ed-40a8-8218-bf7c27aae141@6c48a": {
+    "url": "db://assets/image/weapon/Props_y.png@6c48a",
+    "value": {
+      "depends": [
+        "b029ce84-14ed-40a8-8218-bf7c27aae141"
+      ]
+    },
+    "versionCode": 1
+  },
+  "439987a4-d85f-4035-8e6e-6488d5dbfd83@6c48a": {
+    "url": "db://assets/image/weapon/Props_x.png@6c48a",
+    "value": {
+      "depends": [
+        "439987a4-d85f-4035-8e6e-6488d5dbfd83"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b029ce84-14ed-40a8-8218-bf7c27aae141@f9941": {
+    "url": "db://assets/image/weapon/Props_y.png@f9941",
+    "value": {
+      "depends": [
+        "b029ce84-14ed-40a8-8218-bf7c27aae141@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "439987a4-d85f-4035-8e6e-6488d5dbfd83@f9941": {
+    "url": "db://assets/image/weapon/Props_x.png@f9941",
+    "value": {
+      "depends": [
+        "439987a4-d85f-4035-8e6e-6488d5dbfd83@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "818041bd-4f58-4704-80c8-3568a81abf75": {
+    "url": "db://assets/resources/weapon_arrowheaad.prefab",
+    "value": {
+      "depends": [
+        "439987a4-d85f-4035-8e6e-6488d5dbfd83@f9941"
+      ],
+      "dependScripts": [
+        "fbfe7fc6-a1c5-4da0-9c7b-adce55407106"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fbfe7fc6-a1c5-4da0-9c7b-adce55407106": {
+    "url": "db://assets/Scripts/Weapon.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "d7c04997-6edb-4d0a-8270-80f388c6703b": {
+    "url": "db://assets/Scripts/PoolManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "2f588c4b-c668-4079-aafe-050ae2c58993": {
+    "url": "db://assets/Scripts/Surround.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "486e0c87-4b95-4135-922a-e329f8844764": {
+    "url": "db://assets/Scripts/Sword.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "20cf0156-2993-4a4b-8a6b-3a4d621ce9cf": {
+    "url": "db://assets/resources/Surround.prefab",
+    "value": {
+      "depends": [
+        "9694a47d-777a-47d5-868d-b93f027aa28e"
+      ],
+      "dependScripts": [
+        "2f588c4b-c668-4079-aafe-050ae2c58993"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9694a47d-777a-47d5-868d-b93f027aa28e": {
+    "url": "db://assets/resources/Sword.prefab",
+    "value": {
+      "depends": [
+        "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a@f9941"
+      ],
+      "dependScripts": [
+        "486e0c87-4b95-4135-922a-e329f8844764"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a": {
+    "url": "db://assets/image/weapon/Props_rotate.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a@6c48a": {
+    "url": "db://assets/image/weapon/Props_rotate.png@6c48a",
+    "value": {
+      "depends": [
+        "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a@f9941": {
+    "url": "db://assets/image/weapon/Props_rotate.png@f9941",
+    "value": {
+      "depends": [
+        "8c2df7b1-f26c-41d1-b62b-b5942ac68b6a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2fb1605f-b8b3-4781-9f3d-2b3e030e7086": {
+    "url": "db://assets/Scripts/ResUtil.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "e327fdd3-ca25-415f-b895-e5f412c9e85f": {
+    "url": "db://assets/scene/start.scene",
+    "value": {
+      "depends": [
+        "e327fdd3-ca25-415f-b895-e5f412c9e85f",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941"
+      ],
+      "dependScripts": [
+        "bac6b7f2-152a-4059-be56-bf2225d99503",
+        "306c4e57-2e4b-4185-81a9-2191623122a5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bac6b7f2-152a-4059-be56-bf2225d99503": {
+    "url": "db://assets/Scripts/Start.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "306c4e57-2e4b-4185-81a9-2191623122a5": {
+    "url": "db://assets/Scripts/Globals.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "3d134536-fa2f-4b51-8354-d34c2a0b14ab": {
+    "url": "db://assets/Scripts/FireballProjectile.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "732fccfe-cb8e-47ee-b06b-c4d9b13baf7d": {
+    "url": "db://assets/Scripts/Config/LevelConfig.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f0872200-8aa6-4da1-b3f1-6c55fa57fcc0": {
+    "url": "db://assets/Scripts/Config",
+    "value": {},
+    "versionCode": 1
+  },
+  "4a33e338-6cd7-4db6-845d-164d93d60793": {
+    "url": "db://assets/Scripts/Config/BattleConfig.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "799dd4e7-eaf4-4314-b132-8a9370d12e0c": {
+    "url": "db://assets/Scripts/Config/MonsterConfig.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "4877872e-f843-425a-b819-1c89920ef78d": {
+    "url": "db://assets/Scripts/Config/PlayerConfig.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "59e07d70-e1f6-418c-95b5-7eb8e54baf21": {
+    "url": "db://assets/Scripts/Config/WeaponConfig.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c68efcb0-562e-4f47-9da4-15233e77b0e4": {
+    "url": "db://assets/Scripts/LightningProjectile.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "8bbfb0cf-0923-4e64-9238-b06d3559d85c": {
+    "url": "db://assets/Scripts/ChainLightningProjectile.ts",
+    "value": {},
+    "versionCode": 1
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Enemy-dead",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 9,
+      "width": 16,
+      "height": 10
+    },
+    "offset": {
+      "x": -0.5,
+      "y": -4.5
+    },
+    "originalSize": {
+      "width": 17,
+      "height": 19
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "vertices": {
+      "rawPosition": [
+        -8,
+        -5,
+        0,
+        8,
+        -5,
+        0,
+        -8,
+        5,
+        0,
+        8,
+        5,
+        0
+      ],
+      "indexes": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        3
+      ],
+      "uv": [
+        0,
+        10,
+        16,
+        10,
+        0,
+        0,
+        16,
+        0
+      ],
+      "nuv": [
+        0,
+        0,
+        0.9411764705882353,
+        0,
+        0,
+        0.5263157894736842,
+        0.9411764705882353,
+        0.5263157894736842
+      ],
+      "minPos": {
+        "x": -8,
+        "y": -5,
+        "z": 0
+      },
+      "maxPos": {
+        "x": 8,
+        "y": 5,
+        "z": 0
+      }
+    },
+    "texture": "5009b924-5730-4436-a86d-21b0c70afc89@6c48a",
+    "packable": true,
+    "pixelsToUnit": 100,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "meshType": 0
+  }
+}

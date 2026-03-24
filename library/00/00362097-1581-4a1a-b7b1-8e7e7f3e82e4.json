@@ -1,0 +1,8 @@
+{
+  "__type__": "cc.TextAsset",
+  "_name": "tile",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<tileset version=\"1.10\" tiledversion=\"1.11.2\" name=\"towerDefense_tilesheet\" tilewidth=\"64\" tileheight=\"64\" tilecount=\"299\" columns=\"23\">\r\n <image source=\"towerDefense_tilesheet.png\" width=\"1472\" height=\"832\"/>\r\n</tileset>\r\n"
+}

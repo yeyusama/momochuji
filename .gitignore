@@ -1,0 +1,18 @@
+# Cocos Creator 3D
+temp/
+local/
+native/
+build/
+profiles/
+settings/cocos-creator*.json
+
+# IDE
+.vscode/
+.idea/
+
+# NPM
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
