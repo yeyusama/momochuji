@@ -8,6 +8,7 @@ import { Surround } from './Surround.ts';
 import { Globals } from './Globals.ts';
 import { FireballProjectile } from './FireballProjectile.ts';
 import { Monster } from './JuniorMonster.ts';
+import { Camera as FollowCamera } from './Camera.ts';
 
 import { PlayerConfig } from './Config/PlayerConfig.ts';
 import { WeaponConfig } from './Config/WeaponConfig.ts';
@@ -299,7 +300,7 @@ export class Player extends Component {
 
         while (targets.length < chainCount) {
             const candidates = monsters.filter((node) => {
-                if (targets.includes(node)) return false;
+                if (targets.indexOf(node) !== -1) return false;
                 return Vec2.distance(node.worldPosition, pivot.worldPosition) <= maxBounceRange;
             });
 
@@ -581,22 +582,18 @@ export class Player extends Component {
     }
 
     private shakeLightningView() {
-        const target = BattleContext.ndWeapon || this.node.parent;
-        if (!target || !target.isValid || this.isLightningShaking) return;
+        if (this.isLightningShaking || !this.node.scene) return;
+        const cams = this.node.scene.getComponentsInChildren(FollowCamera);
+        if (!cams || cams.length === 0) return;
 
-        const origin = target.position.clone();
         const distance = WeaponConfig.lightningChain.vfx.shakeDistance;
         const dur = WeaponConfig.lightningChain.vfx.shakeDuration;
-        this.isLightningShaking = true;
 
-        tween(target)
-            .to(dur * 0.33, { position: v3(origin.x + (Math.random() * 2 - 1) * distance, origin.y + (Math.random() * 2 - 1) * distance, origin.z) })
-            .to(dur * 0.33, { position: v3(origin.x + (Math.random() * 2 - 1) * distance, origin.y + (Math.random() * 2 - 1) * distance, origin.z) })
-            .to(dur * 0.34, { position: origin })
-            .call(() => {
-                this.isLightningShaking = false;
-            })
-            .start();
+        this.isLightningShaking = true;
+        cams[0].playShake(dur, distance);
+        this.scheduleOnce(() => {
+            this.isLightningShaking = false;
+        }, dur);
     }
 
     private prewarmLightningPools() {
