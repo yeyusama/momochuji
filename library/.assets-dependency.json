@@ -4,17 +4,10 @@
       "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tsx",
       "D:\\wxgame\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png"
     ],
-    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled.tmx": [
-      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx",
-      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png"
-    ],
-    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_1.tmx": [
-      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx",
-      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png"
-    ],
-    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_0.tmx": [
-      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx",
-      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png"
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\map_1.tmx": [
+      "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1.png",
+      "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01.png",
+      "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1-1.png"
     ]
   }
 }

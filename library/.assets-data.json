@@ -15,9 +15,9 @@
       "depends": [
         "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a",
         "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
-        "59a2ded8-aae9-4d36-b809-585720e2f8ce",
         "27da4e42-ee66-4721-b27e-9a186b916cf3@f9941",
         "29f8b334-521e-4837-ada3-b3d637800a23@f9941",
+        "a78b8a1d-fb25-4e44-876b-eec08cc37f18",
         "57520716-48c8-4a19-8acf-41c9f8777fb0@f9941",
         "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@f9941",
         "c2039067-1d98-4443-b5ac-de60e66985cf@f9941",
@@ -741,19 +741,12 @@
   },
   "59a2ded8-aae9-4d36-b809-585720e2f8ce": {
     "url": "db://assets/res/map/tiled.tmx",
-    "value": {
-      "depends": [
-        "00362097-1581-4a1a-b7b1-8e7e7f3e82e4",
-        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@f9941"
-      ]
-    },
+    "value": {},
     "versionCode": 1
   },
   "00362097-1581-4a1a-b7b1-8e7e7f3e82e4": {
     "url": "db://assets/res/map/tile.tsx",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "b29aee33-4d15-4511-a26a-6c7139094a22": {
@@ -806,9 +799,7 @@
   },
   "7b1f60a0-52cb-4e08-a315-6e18913e7ce0": {
     "url": "db://assets/res/map/towerDefense_tilesheet.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@6c48a": {
@@ -1297,20 +1288,113 @@
   },
   "8d4e9a12-3c5b-4e6f-a7b8-9012abcdef01": {
     "url": "db://assets/res/map/tiled_chunk_0.tmx",
-    "value": {
-      "depends": [
-        "00362097-1581-4a1a-b7b1-8e7e7f3e82e4",
-        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@f9941"
-      ]
-    },
+    "value": {},
     "versionCode": 1
   },
   "9e5f0b23-4d6c-5f7a-b8c9-012345678902": {
     "url": "db://assets/res/map/tiled_chunk_1.tmx",
+    "value": {},
+    "versionCode": 1
+  },
+  "317cb71f-b97f-42e3-9e2a-4ac3a98297d6": {
+    "url": "db://assets/res/plist",
+    "value": {},
+    "versionCode": 1
+  },
+  "b7468acf-2db9-433c-9d1d-3dd8bb366b93": {
+    "url": "db://assets/res/plist/particle_texture.plist",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1a59b06f-16f2-478a-8f93-964ab22eabfe": {
+    "url": "db://assets/image/tiled",
+    "value": {},
+    "versionCode": 1
+  },
+  "a78b8a1d-fb25-4e44-876b-eec08cc37f18": {
+    "url": "db://assets/res/map/map_1.tmx",
     "value": {
       "depends": [
-        "00362097-1581-4a1a-b7b1-8e7e7f3e82e4",
-        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@f9941"
+        "f49d554b-9e4c-4991-a158-a51332ee9810@f9941",
+        "83befa20-acaa-40c1-8903-82589a5d50eb@f9941",
+        "31716788-fbcf-4351-9d4c-4453d1916e8b@f9941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "31716788-fbcf-4351-9d4c-4453d1916e8b": {
+    "url": "db://assets/image/tiled/01-1-1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f49d554b-9e4c-4991-a158-a51332ee9810": {
+    "url": "db://assets/image/tiled/01-1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "83befa20-acaa-40c1-8903-82589a5d50eb": {
+    "url": "db://assets/image/tiled/01.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f49d554b-9e4c-4991-a158-a51332ee9810@6c48a": {
+    "url": "db://assets/image/tiled/01-1.png@6c48a",
+    "value": {
+      "depends": [
+        "f49d554b-9e4c-4991-a158-a51332ee9810"
+      ]
+    },
+    "versionCode": 1
+  },
+  "31716788-fbcf-4351-9d4c-4453d1916e8b@6c48a": {
+    "url": "db://assets/image/tiled/01-1-1.png@6c48a",
+    "value": {
+      "depends": [
+        "31716788-fbcf-4351-9d4c-4453d1916e8b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "83befa20-acaa-40c1-8903-82589a5d50eb@6c48a": {
+    "url": "db://assets/image/tiled/01.png@6c48a",
+    "value": {
+      "depends": [
+        "83befa20-acaa-40c1-8903-82589a5d50eb"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f49d554b-9e4c-4991-a158-a51332ee9810@f9941": {
+    "url": "db://assets/image/tiled/01-1.png@f9941",
+    "value": {
+      "depends": [
+        "f49d554b-9e4c-4991-a158-a51332ee9810@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "31716788-fbcf-4351-9d4c-4453d1916e8b@f9941": {
+    "url": "db://assets/image/tiled/01-1-1.png@f9941",
+    "value": {
+      "depends": [
+        "31716788-fbcf-4351-9d4c-4453d1916e8b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "83befa20-acaa-40c1-8903-82589a5d50eb@f9941": {
+    "url": "db://assets/image/tiled/01.png@f9941",
+    "value": {
+      "depends": [
+        "83befa20-acaa-40c1-8903-82589a5d50eb@6c48a"
       ]
     },
     "versionCode": 1
