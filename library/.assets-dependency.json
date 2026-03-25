@@ -7,6 +7,14 @@
     "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled.tmx": [
       "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx",
       "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png"
+    ],
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_1.tmx": [
+      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx",
+      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png"
+    ],
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_0.tmx": [
+      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx",
+      "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png"
     ]
   }
 }

@@ -533,7 +533,7 @@
       "uuid": "7cfc156a-42c5-4bf5-87fe-c73c582d8d68"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts": {
-      "time": 1774371719836.1167,
+      "time": 1774374795196.7173,
       "uuid": "7d9d65af-00a8-4aef-9eb8-2276ae2cd0df"
     },
     "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI": {
@@ -553,7 +553,7 @@
       "uuid": "ffa2aae1-a34c-4a1f-b8eb-0d4f8754eb65"
     },
     "D:\\TheIdeal\\momochuji\\assets\\res\\map": {
-      "time": 1761793020310.915,
+      "time": 1774374825239.3484,
       "uuid": "51f9d765-c164-48e8-a0f5-c603770f1436"
     },
     "D:\\TheIdeal\\momochuji\\assets\\res\\operation": {
@@ -577,11 +577,11 @@
       "uuid": "360d17ab-9a61-442f-9c8f-c04af29f50ff"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Battle.ts": {
-      "time": 1774371716362.3442,
+      "time": 1774374799420.284,
       "uuid": "659ad14a-d779-4b5b-9e43-74976e6dadfa"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattleContext.ts": {
-      "time": 1773852330407.4224,
+      "time": 1774374724284.2734,
       "uuid": "e1fd39b3-75c5-4387-aa2b-7175840f8f6e"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Camera.ts": {
@@ -750,7 +750,7 @@
       "uuid": "818041bd-4f58-4704-80c8-3568a81abf75"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\battle.scene": {
-      "time": 1774347178047.6167,
+      "time": 1774375989681.6147,
       "uuid": "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\start.scene": {
@@ -1023,7 +1023,7 @@
       "time": 1773854808959.0486
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config": {
-      "time": 1774371723186.565,
+      "time": 1774374795199.8596,
       "uuid": "f0872200-8aa6-4da1-b3f1-6c55fa57fcc0"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\BattleConfig.ts.meta": {
@@ -1053,6 +1053,55 @@
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\WeaponConfig.ts": {
       "time": 1774370682342.3757,
       "uuid": "59e07d70-e1f6-418c-95b5-7eb8e54baf21"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World.meta": {
+      "time": 1774374830895.6812
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\ChunkGridConfig.ts.meta": {
+      "time": 1774374795199.8596
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\ChunkAdjacencyNotes.ts.meta": {
+      "time": 1774374795567.2234
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\ChunkBiomeResolver.ts.meta": {
+      "time": 1774374795939.6057
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\WorldChunkManager.ts.meta": {
+      "time": 1774374796002.8933
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World": {
+      "time": 1774374796002.8933,
+      "uuid": "b4c5d6e7-f8a9-4122-3344-5566778899aa"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\ChunkGridConfig.ts": {
+      "time": 1774374861578.3875,
+      "uuid": "f8a9b1c2-d3e4-4567-8901-23456789abcd"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\ChunkAdjacencyNotes.ts": {
+      "time": 1774374723279.9795,
+      "uuid": "e7f8a9b1-c2d3-4455-6677-889900aabbcc"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\ChunkBiomeResolver.ts": {
+      "time": 1774374749764.9092,
+      "uuid": "d6e7f8a9-b1c2-4344-5566-77889900aabb"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\WorldChunkManager.ts": {
+      "time": 1774374861824.7734,
+      "uuid": "c5d6e7f8-a9b0-4233-4455-66778899aabb"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_0.tmx.meta": {
+      "time": 1774374825239.3484
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_1.tmx.meta": {
+      "time": 1774374825239.3484
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_1.tmx": {
+      "time": 1774374864146.9243,
+      "uuid": "9e5f0b23-4d6c-5f7a-b8c9-012345678902"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled_chunk_0.tmx": {
+      "time": 1774374864117.761,
+      "uuid": "8d4e9a12-3c5b-4e6f-a7b8-9012abcdef01"
     }
   },
   "missing": {

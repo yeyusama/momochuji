@@ -1269,5 +1269,50 @@
     "url": "db://assets/Scripts/ChainLightningProjectile.ts",
     "value": {},
     "versionCode": 1
+  },
+  "b4c5d6e7-f8a9-4122-3344-5566778899aa": {
+    "url": "db://assets/Scripts/World",
+    "value": {},
+    "versionCode": 1
+  },
+  "f8a9b1c2-d3e4-4567-8901-23456789abcd": {
+    "url": "db://assets/Scripts/Config/ChunkGridConfig.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "e7f8a9b1-c2d3-4455-6677-889900aabbcc": {
+    "url": "db://assets/Scripts/World/ChunkAdjacencyNotes.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "d6e7f8a9-b1c2-4344-5566-77889900aabb": {
+    "url": "db://assets/Scripts/World/ChunkBiomeResolver.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c5d6e7f8-a9b0-4233-4455-66778899aabb": {
+    "url": "db://assets/Scripts/World/WorldChunkManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "8d4e9a12-3c5b-4e6f-a7b8-9012abcdef01": {
+    "url": "db://assets/res/map/tiled_chunk_0.tmx",
+    "value": {
+      "depends": [
+        "00362097-1581-4a1a-b7b1-8e7e7f3e82e4",
+        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@f9941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9e5f0b23-4d6c-5f7a-b8c9-012345678902": {
+    "url": "db://assets/res/map/tiled_chunk_1.tmx",
+    "value": {
+      "depends": [
+        "00362097-1581-4a1a-b7b1-8e7e7f3e82e4",
+        "7b1f60a0-52cb-4e08-a315-6e18913e7ce0@f9941"
+      ]
+    },
+    "versionCode": 1
   }
 }

@@ -2,6 +2,7 @@ import { _decorator, Component, Layers, Node } from 'cc';
 import { Joystick } from './Joystick.ts';
 import { Player } from './Player.ts';
 import { BattleContext } from './BattleContext.ts';
+import { WorldChunkManager } from './World/WorldChunkManager.ts';
 import { Constant } from './Constant.ts';
 import { Globals } from './Globals.ts';
 import { Util } from './Util.ts';
@@ -37,6 +38,14 @@ export class Battle extends Component {
 
         // 创建武器节点
 
+        const mapNode = this.node.getChildByName('Map');
+        const streamRoot = new Node('WorldChunks');
+        streamRoot.layer = Layers.Enum.UI_2D;
+        this.node.addChild(streamRoot);
+        if (mapNode) {
+            streamRoot.setSiblingIndex(mapNode.getSiblingIndex());
+        }
+        streamRoot.addComponent(WorldChunkManager);
 
     }
 
