@@ -19,7 +19,7 @@ export const ChunkGridConfig = {
      * 当 WorldChunkManager 未在编辑器填入 chunkAssets 时，按 UUID 加载（与本仓库 res/map 下 tmx 的 .meta 一致）。
      * 添加新区块资源后把 uuid 追加到此数组，并与 ChunkBiomeResolver 中 biome 数量对齐。
      */
-    /** 流式专用：与 tiled.tmx 同尺寸，对象层为空，避免多块重复生成碰撞体。可在 Tiled 中改贴图做 biome1。 */
+    /** 临时停用：当前已回退为单地图渲染，不应再使用 fallback chunk UUID。 */
     fallbackChunkAssetUuids: [
         '8d4e9a12-3c5b-4e6f-a7b8-9012abcdef01',
         '9e5f0b23-4d6c-5f7a-b8c9-012345678902',

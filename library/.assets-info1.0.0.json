@@ -266,20 +266,8 @@
     "D:\\wxgame\\momochuji\\assets\\res\\map\\tiled.tmx.meta": {
       "time": 1760339105641.235
     },
-    "D:\\wxgame\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png": {
-      "time": 1469766180000,
-      "uuid": "7b1f60a0-52cb-4e08-a315-6e18913e7ce0"
-    },
-    "D:\\wxgame\\momochuji\\assets\\res\\map\\tiled.tmx": {
-      "time": 1760341681827.698,
-      "uuid": "59a2ded8-aae9-4d36-b809-585720e2f8ce"
-    },
     "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tsx.meta": {
       "time": 1760339105629.909
-    },
-    "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tsx": {
-      "time": 1760341685548.782,
-      "uuid": "00362097-1581-4a1a-b7b1-8e7e7f3e82e4"
     },
     "D:\\wxgame\\momochuji\\assets\\Scripts\\BattleContext.ts.meta": {
       "time": 1760343209745.341
@@ -525,11 +513,11 @@
       "uuid": "adbaebff-41a0-4cd2-b957-a0aa00287084"
     },
     "D:\\TheIdeal\\momochuji\\assets\\resources": {
-      "time": 1761793020425.926,
+      "time": 1774594658072.3413,
       "uuid": "06998c6d-06fe-4b0a-95a7-7f82184887ac"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene": {
-      "time": 1774412248102.791,
+      "time": 1774547244564.645,
       "uuid": "7cfc156a-42c5-4bf5-87fe-c73c582d8d68"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts": {
@@ -553,7 +541,7 @@
       "uuid": "ffa2aae1-a34c-4a1f-b8eb-0d4f8754eb65"
     },
     "D:\\TheIdeal\\momochuji\\assets\\res\\map": {
-      "time": 1774422852046.299,
+      "time": 1774594812297.618,
       "uuid": "51f9d765-c164-48e8-a0f5-c603770f1436"
     },
     "D:\\TheIdeal\\momochuji\\assets\\res\\operation": {
@@ -577,7 +565,7 @@
       "uuid": "360d17ab-9a61-442f-9c8f-c04af29f50ff"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Battle.ts": {
-      "time": 1774412195483.813,
+      "time": 1774548522914.1394,
       "uuid": "659ad14a-d779-4b5b-9e43-74976e6dadfa"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattleContext.ts": {
@@ -750,7 +738,7 @@
       "uuid": "818041bd-4f58-4704-80c8-3568a81abf75"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\battle.scene": {
-      "time": 1774419315764.268,
+      "time": 1774631997823.4768,
       "uuid": "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\start.scene": {
@@ -1053,7 +1041,7 @@
       "uuid": "b4c5d6e7-f8a9-4122-3344-5566778899aa"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\ChunkGridConfig.ts": {
-      "time": 1774374861578.3875,
+      "time": 1774548531147.9343,
       "uuid": "f8a9b1c2-d3e4-4567-8901-23456789abcd"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\ChunkAdjacencyNotes.ts": {
@@ -1065,7 +1053,7 @@
       "uuid": "d6e7f8a9-b1c2-4344-5566-77889900aabb"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\WorldChunkManager.ts": {
-      "time": 1774374861824.7734,
+      "time": 1774548526826.2146,
       "uuid": "c5d6e7f8-a9b0-4233-4455-66778899aabb"
     },
     "D:\\TheIdeal\\momochuji\\assets\\res\\plist.meta": {
@@ -1086,7 +1074,7 @@
       "time": 1774417240383.7244
     },
     "D:\\TheIdeal\\momochuji\\assets\\image\\tiled": {
-      "time": 1774417240385.8984,
+      "time": 1774594703853.313,
       "uuid": "1a59b06f-16f2-478a-8f93-964ab22eabfe"
     },
     "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1-1.png.meta": {
@@ -1102,7 +1090,7 @@
       "time": 1774419148462.6948
     },
     "D:\\TheIdeal\\momochuji\\assets\\res\\map\\map_1.tmx": {
-      "time": 1774422852045.275,
+      "time": 1774594812295.615,
       "uuid": "a78b8a1d-fb25-4e44-876b-eec08cc37f18"
     },
     "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1.png": {
@@ -1116,6 +1104,167 @@
     "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01.png": {
       "time": 1774408746383.0798,
       "uuid": "83befa20-acaa-40c1-8903-82589a5d50eb"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\new_map.png": {
+      "time": 1774546885053.2336,
+      "uuid": "eea8842d-17f4-4106-8451-84db098bb71e"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\new_map.png.meta": {
+      "time": 1774547060993.684
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\map_1 - 副本.tmx.meta": {
+      "time": 1774547595178.6982
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\res\\map\\map_1 - 副本.tmx": {
+      "time": 1774422852045.275,
+      "uuid": "4aea1e34-9974-4ec4-ae59-a72ae170b226"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img.meta": {
+      "time": 1774594658082.1184
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img": {
+      "time": 1774631972154.6863,
+      "uuid": "4b9cfa6d-a1f4-4cbe-abe0-53a36706e662"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\new_map.png.meta": {
+      "time": 1774594713407.8257
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\new_map.png": {
+      "time": 1774546885053.2336,
+      "uuid": "7ca8ac01-3844-4a17-a6db-13544624f00e"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\TiledMap.meta": {
+      "time": 1774595273911.2056
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\TiledMap": {
+      "time": 1774631993048.6753,
+      "uuid": "18e91858-7c91-406f-8f44-9bf550d09903"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\TiledMap\\map.tmx.meta": {
+      "time": 1774631994458.6206
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\TiledMap\\map.tmx": {
+      "time": 1774631993047.2402,
+      "uuid": "3d9cc47f-55f6-4daf-9508-71d16e1fae15"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans.meta": {
+      "time": 1774631972162.1582
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans": {
+      "time": 1774632255085.5962,
+      "uuid": "9bd274cb-049d-4f34-bf5b-8a1aac98c48c"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_1.png.meta": {
+      "time": 1774632118279.4731
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_2.png.meta": {
+      "time": 1774631972277.124
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_2_1.png.meta": {
+      "time": 1774631972301.5107
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_2_2.png.meta": {
+      "time": 1774631972259.3882
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3.png.meta": {
+      "time": 1774631972270.003
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_1.png.meta": {
+      "time": 1774631972306.9822
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_2.png.meta": {
+      "time": 1774631972326.4097
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_3.png.meta": {
+      "time": 1774631972337.851
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_4.png.meta": {
+      "time": 1774631972346.8708
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_5.png.meta": {
+      "time": 1774631972351.4392
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_4_1.png.meta": {
+      "time": 1774631972372.8079
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_4_2.png.meta": {
+      "time": 1774631972378.8076
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_1.png.meta": {
+      "time": 1774631972380.8076
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_2.png.meta": {
+      "time": 1774631972393.4102
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_2_2.png": {
+      "time": 1774631418076.92,
+      "uuid": "76b4b2ec-49a5-44f4-918b-7d5ea7ed404a"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3.png": {
+      "time": 1774631418078.9841,
+      "uuid": "42970287-8420-4008-b3a1-163729be6195"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_2.png": {
+      "time": 1774631418065.8533,
+      "uuid": "abc342eb-74b4-4e5b-8ae4-eb8ba439370b"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_1.png": {
+      "time": 1774631418062.5059,
+      "uuid": "3e0351c2-f5dd-4817-b1a1-c211b5e03dd0"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_2_1.png": {
+      "time": 1774631418070.8984,
+      "uuid": "63e9357b-6fc5-4f42-a310-35c7e3fc39eb"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_1.png": {
+      "time": 1774631418084.4915,
+      "uuid": "d4125f48-8e99-4685-92e5-0ab328e3867c"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_2.png": {
+      "time": 1774631418090.92,
+      "uuid": "30bc4c20-501f-454b-8b14-155883aa5019"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_3.png": {
+      "time": 1774631418096.246,
+      "uuid": "64d82cd8-83c1-4b7a-86a3-baae74b04eac"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_4.png": {
+      "time": 1774631418114.5828,
+      "uuid": "2e96fe84-d211-42f7-bc74-7478447a9a1c"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_3_5.png": {
+      "time": 1774631418116.0725,
+      "uuid": "9068b5be-c623-4532-b57f-d1ae246bb4c5"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_4_1.png": {
+      "time": 1774631418101.363,
+      "uuid": "61e2fbec-d10d-4ea5-bc66-20f16baf290e"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_4_2.png": {
+      "time": 1774631418104.417,
+      "uuid": "07548b6e-30b0-4e17-8528-26af19284c44"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_1.png": {
+      "time": 1774631418106.0205,
+      "uuid": "6e17acbe-6a91-48d8-be47-a83fb3ad64a0"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_2.png": {
+      "time": 1774631418109.3672,
+      "uuid": "5a6cf910-38e7-46bf-972a-33c1ad50840d"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_3.png.meta": {
+      "time": 1774632199496.1995
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_3.png": {
+      "time": 1774631418111.1987,
+      "uuid": "97b1fcf7-eb85-4e98-bfb7-c8b1a850c531"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_2_4.png.meta": {
+      "time": 1774632255102.81
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_2_4.png": {
+      "time": 1774631418118.4265,
+      "uuid": "6d220226-5ce9-40a2-8837-e10830ce7917"
     }
   },
   "missing": {
@@ -1160,9 +1309,9 @@
       "removeTime": 1760334790482
     },
     "59a2ded8-aae9-4d36-b809-585720e2f8ce": {
-      "path": "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tiled.tmx",
-      "time": 1774412463601.0796,
-      "removeTime": 1774417348425
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tiled.tmx",
+      "time": 1760341681827.698,
+      "removeTime": 1774547318018
     },
     "679f3595-0128-4374-a647-4d66768544f9": {
       "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tmx",
@@ -1180,9 +1329,9 @@
       "removeTime": 1760339915942
     },
     "00362097-1581-4a1a-b7b1-8e7e7f3e82e4": {
-      "path": "D:\\TheIdeal\\momochuji\\assets\\res\\map\\tile.tsx",
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tsx",
       "time": 1760341685548.782,
-      "removeTime": 1774417468893
+      "removeTime": 1774547318018
     },
     "b29aee33-4d15-4511-a26a-6c7139094a22": {
       "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\tile.tmx",
@@ -1265,9 +1414,54 @@
       "removeTime": 1774417326754
     },
     "7b1f60a0-52cb-4e08-a315-6e18913e7ce0": {
-      "path": "D:\\TheIdeal\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png",
+      "path": "D:\\wxgame\\momochuji\\assets\\res\\map\\towerDefense_tilesheet.png",
       "time": 1469766180000,
-      "removeTime": 1774417455809
+      "removeTime": 1774547318018
+    },
+    "6d0714de-0192-4d81-bc08-50b6e15595b2": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\res\\map\\map_2.tmx",
+      "time": 1774541927244.8926,
+      "removeTime": 1774547389871
+    },
+    "355e4fcd-869d-490f-b69c-adba1b19aaf7": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\res\\map\\map.tmx",
+      "time": 1774547196209.2812,
+      "removeTime": 1774547410765
+    },
+    "033b4748-ea42-4dd2-a6d4-7203435ba068": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\plants_1.png",
+      "time": 1774594405199.354,
+      "removeTime": 1774594713240
+    },
+    "7efb10c0-fab7-4938-8ac5-d53bcccc6bc0": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\plants_2.png",
+      "time": 1774553113316.2417,
+      "removeTime": 1774594713240
+    },
+    "f06ceca8-1020-4f4e-b37b-6ea2f96f757c": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plants_1.png",
+      "time": 1774594405199.354,
+      "removeTime": 1774631972152
+    },
+    "90d33659-6d2e-4f9b-9298-53c442a73f4a": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plants_2.png",
+      "time": 1774553113316.2417,
+      "removeTime": 1774631972153
+    },
+    "4740e517-e733-4f26-808a-5a90374923d4": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_24.gif",
+      "time": 1774631418118.4265,
+      "removeTime": 1774632199462
+    },
+    "163cfab3-0ddb-4229-9c57-11524d933f73": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_3.gif",
+      "time": 1774631418111.1987,
+      "removeTime": 1774632199463
+    },
+    "5c07e220-99ef-42e2-bc3b-0922d993294b": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_1_24.png",
+      "time": 1774631418118.4265,
+      "removeTime": 1774632255081
     }
   }
 }

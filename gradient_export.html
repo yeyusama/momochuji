@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DCE082 渐变图导出</title>
+  <style>
+    :root {
+      --theme: #DCE082;
+      --light-1: #e5eaa0;
+      --light-2: #f0f3ba;
+      --light-3: #f5f8c8;
+      --deep-1: #cfd86e;
+      --deep-2: #bcc95a;
+      --deep-3: #afbf4e;
+      --bg: #f6f7ef;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      gap: 16px;
+      padding: 24px;
+      background: var(--bg);
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: #596043;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 16px;
+      background: #7f9150;
+      color: #fff;
+      font-size: 14px;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    button:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .tip {
+      font-size: 13px;
+      opacity: 0.85;
+    }
+
+    /* 目标画布：1920 x 1280 */
+    #artboard {
+      width: 1920px;
+      height: 1280px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at 50% 48%,
+          rgba(220, 224, 130, 1) 0%,
+          rgba(220, 224, 130, 0.99) 34%,
+          rgba(220, 224, 130, 0.95) 64%,
+          rgba(220, 224, 130, 0.86) 100%),
+        radial-gradient(circle at 26% 24%,
+          rgba(245, 248, 200, 0.52) 0%,
+          rgba(245, 248, 200, 0.18) 26%,
+          rgba(245, 248, 200, 0) 56%),
+        radial-gradient(circle at 75% 30%,
+          rgba(175, 191, 78, 0.40) 0%,
+          rgba(175, 191, 78, 0.16) 28%,
+          rgba(175, 191, 78, 0) 58%),
+        radial-gradient(circle at 18% 78%,
+          rgba(229, 234, 160, 0.40) 0%,
+          rgba(229, 234, 160, 0.14) 30%,
+          rgba(229, 234, 160, 0) 56%),
+        radial-gradient(circle at 84% 80%,
+          rgba(188, 201, 90, 0.34) 0%,
+          rgba(188, 201, 90, 0.12) 30%,
+          rgba(188, 201, 90, 0) 60%),
+        linear-gradient(145deg, #e1e68e 0%, #d6dd79 48%, #c8d265 100%);
+      box-shadow: 0 16px 40px rgba(106, 115, 74, 0.18);
+    }
+
+    /* 额外柔和层，增强“向外散发”感 */
+    #artboard::before,
+    #artboard::after {
+      content: "";
+      position: absolute;
+      inset: -16%;
+      pointer-events: none;
+      mix-blend-mode: soft-light;
+    }
+
+    #artboard::before {
+      background:
+        radial-gradient(circle at 48% 50%,
+          rgba(255, 255, 255, 0.38) 0%,
+          rgba(255, 255, 255, 0.16) 34%,
+          rgba(255, 255, 255, 0.00) 66%),
+        radial-gradient(circle at 50% 50%,
+          rgba(180, 191, 85, 0.32) 0%,
+          rgba(180, 191, 85, 0.00) 72%);
+      filter: blur(14px);
+    }
+
+    #artboard::after {
+      background:
+        radial-gradient(circle at 50% 52%,
+          rgba(230, 235, 167, 0.36) 0%,
+          rgba(230, 235, 167, 0.00) 66%),
+        radial-gradient(circle at 50% 52%,
+          rgba(194, 206, 99, 0.34) 12%,
+          rgba(194, 206, 99, 0.00) 76%);
+      filter: blur(24px);
+      opacity: 0.92;
+    }
+
+    @media (max-width: 2000px) {
+      #artboard {
+        transform: scale(0.45);
+        transform-origin: top center;
+        margin-bottom: -700px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <button id="downloadBtn">下载为 PNG 图片</button>
+    <span class="tip">尺寸固定为 1920 × 1280</span>
+  </div>
+
+  <div id="artboard" aria-label="DCE082 主题渐变背景">
+    <img src="assets/resources/Img/plants_1.png" alt="plants_1" style="position: absolute; top: 0; left: 0; width: 80%; height: 80%; object-fit: cover;" />
+  </div>
+
+  <script>
+    const width = 1920;
+    const height = 1280;
+
+    function createSVGDataURL() {
+      const svg = `
+<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">
+  <defs>
+    <radialGradient id="gBase" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#DCE082" stop-opacity="1"/>
+      <stop offset="34%" stop-color="#DCE082" stop-opacity="0.99"/>
+      <stop offset="64%" stop-color="#DCE082" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#DCE082" stop-opacity="0.86"/>
+    </radialGradient>
+    <radialGradient id="g1" cx="26%" cy="24%" r="35%">
+      <stop offset="0%" stop-color="#F5F8C8" stop-opacity="0.52"/>
+      <stop offset="26%" stop-color="#F5F8C8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F0F3BA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="75%" cy="30%" r="35%">
+      <stop offset="0%" stop-color="#AFBF4E" stop-opacity="0.40"/>
+      <stop offset="28%" stop-color="#AFBF4E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#CFD86E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="18%" cy="78%" r="33%">
+      <stop offset="0%" stop-color="#E5EAA0" stop-opacity="0.40"/>
+      <stop offset="30%" stop-color="#E5EAA0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#E5EAA0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g4" cx="84%" cy="80%" r="33%">
+      <stop offset="0%" stop-color="#BCC95A" stop-opacity="0.34"/>
+      <stop offset="30%" stop-color="#BCC95A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#BCC95A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E1E68E"/>
+      <stop offset="48%" stop-color="#D6DD79"/>
+      <stop offset="100%" stop-color="#C8D265"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="100%" height="100%" fill="url(#gBg)"/>
+  <rect width="100%" height="100%" fill="url(#gBase)"/>
+  <rect width="100%" height="100%" fill="url(#g1)"/>
+  <rect width="100%" height="100%" fill="url(#g2)"/>
+  <rect width="100%" height="100%" fill="url(#g3)"/>
+  <rect width="100%" height="100%" fill="url(#g4)"/>
+</svg>`;
+
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    async function downloadPng() {
+      const img = new Image();
+      img.decoding = "async";
+      img.src = createSVGDataURL();
+
+      await new Promise((resolve, reject) => {
+        img.onload = resolve;
+        img.onerror = reject;
+      });
+
+      const canvas = document.createElement("canvas");
+      canvas.width = width;
+      canvas.height = height;
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0, width, height);
+
+      const link = document.createElement("a");
+      link.download = "dce082-theme-1920x1280.png";
+      link.href = canvas.toDataURL("image/png");
+      link.click();
+    }
+
+    document.getElementById("downloadBtn").addEventListener("click", () => {
+      downloadPng().catch((err) => {
+        console.error(err);
+        alert("导出失败，请重试。");
+      });
+    });
+  </script>
+</body>
+</html>

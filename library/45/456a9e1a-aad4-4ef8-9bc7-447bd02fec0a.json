@@ -786,7 +786,7 @@
   },
   {
     "__type__": "cc.Node",
-    "_name": "Map",
+    "_name": "map",
     "_objFlags": 0,
     "__editorExtras__": {},
     "_parent": {
@@ -834,7 +834,7 @@
       "y": 0,
       "z": 0
     },
-    "_id": "28ytbI3RRJIY+sIoWQmnPf"
+    "_id": "8fYeoeQUREZaC2pzm+f9q3"
   },
   {
     "__type__": "cc.Node",
@@ -882,7 +882,7 @@
       "y": 0,
       "z": 0
     },
-    "_id": "b4xGSDwlhGlZNERo3TZdmJ"
+    "_id": "d4HsMvu4ZDc7Uro1EwrCZi"
   },
   {
     "__type__": "cc.UITransform",
@@ -896,7 +896,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1920,
+      "width": 720,
       "height": 1280
     },
     "_anchorPoint": {
@@ -904,7 +904,7 @@
       "x": 0.5,
       "y": 0.5
     },
-    "_id": "ecj/e9FWlMAK3My2sXpLIl"
+    "_id": "95D3J7ozpI7qGJOajJw37S"
   },
   {
     "__type__": "cc.TiledLayer",
@@ -926,7 +926,7 @@
       "b": 255,
       "a": 255
     },
-    "_id": "fbSZwAQylCoqvqHVBb09N3"
+    "_id": "79Vat5CDtL0IHpAzdcfuus"
   },
   {
     "__type__": "cc.UITransform",
@@ -940,7 +940,7 @@
     "__prefab": null,
     "_contentSize": {
       "__type__": "cc.Size",
-      "width": 1920,
+      "width": 720,
       "height": 1280
     },
     "_anchorPoint": {
@@ -948,7 +948,7 @@
       "x": 0.5,
       "y": 0.5
     },
-    "_id": "dcYSo4+ZpAg5dmfXKck9oC"
+    "_id": "favmHa0TtNg4nH0vMT9UeL"
   },
   {
     "__type__": "cc.TiledMap",
@@ -961,12 +961,12 @@
     "_enabled": true,
     "__prefab": null,
     "_tmxFile": {
-      "__uuid__": "a78b8a1d-fb25-4e44-876b-eec08cc37f18",
+      "__uuid__": "3d9cc47f-55f6-4daf-9508-71d16e1fae15",
       "__expectedType__": "cc.TiledMapAsset"
     },
     "_enableCulling": true,
     "cleanupImageCache": true,
-    "_id": "80rRBkTkdD+KOJkQsrxnCj"
+    "_id": "4bAjfrNG9D14GPAGAqDbOp"
   },
   {
     "__type__": "cc.Node",

@@ -17,7 +17,7 @@
         "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
         "27da4e42-ee66-4721-b27e-9a186b916cf3@f9941",
         "29f8b334-521e-4837-ada3-b3d637800a23@f9941",
-        "a78b8a1d-fb25-4e44-876b-eec08cc37f18",
+        "3d9cc47f-55f6-4daf-9508-71d16e1fae15",
         "57520716-48c8-4a19-8acf-41c9f8777fb0@f9941",
         "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@f9941",
         "c2039067-1d98-4443-b5ac-de60e66985cf@f9941",
@@ -1317,9 +1317,7 @@
     "url": "db://assets/res/map/map_1.tmx",
     "value": {
       "depends": [
-        "f49d554b-9e4c-4991-a158-a51332ee9810@f9941",
-        "83befa20-acaa-40c1-8903-82589a5d50eb@f9941",
-        "31716788-fbcf-4351-9d4c-4453d1916e8b@f9941"
+        "eea8842d-17f4-4106-8451-84db098bb71e@f9941"
       ]
     },
     "versionCode": 1
@@ -1395,6 +1393,626 @@
     "value": {
       "depends": [
         "83befa20-acaa-40c1-8903-82589a5d50eb@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "eea8842d-17f4-4106-8451-84db098bb71e": {
+    "url": "db://assets/image/tiled/new_map.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "355e4fcd-869d-490f-b69c-adba1b19aaf7": {
+    "url": "db://assets/res/map/map.tmx",
+    "value": {},
+    "versionCode": 1
+  },
+  "6d0714de-0192-4d81-bc08-50b6e15595b2": {
+    "url": "db://assets/res/map/map_2.tmx",
+    "value": {},
+    "versionCode": 1
+  },
+  "eea8842d-17f4-4106-8451-84db098bb71e@6c48a": {
+    "url": "db://assets/image/tiled/new_map.png@6c48a",
+    "value": {
+      "depends": [
+        "eea8842d-17f4-4106-8451-84db098bb71e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "eea8842d-17f4-4106-8451-84db098bb71e@f9941": {
+    "url": "db://assets/image/tiled/new_map.png@f9941",
+    "value": {
+      "depends": [
+        "eea8842d-17f4-4106-8451-84db098bb71e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4aea1e34-9974-4ec4-ae59-a72ae170b226": {
+    "url": "db://assets/res/map/map_1 - 副本.tmx",
+    "value": {
+      "depends": [
+        "f49d554b-9e4c-4991-a158-a51332ee9810@f9941",
+        "83befa20-acaa-40c1-8903-82589a5d50eb@f9941",
+        "31716788-fbcf-4351-9d4c-4453d1916e8b@f9941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "033b4748-ea42-4dd2-a6d4-7203435ba068": {
+    "url": "db://assets/image/tiled/plants_1.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "7efb10c0-fab7-4938-8ac5-d53bcccc6bc0": {
+    "url": "db://assets/image/tiled/plants_2.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "033b4748-ea42-4dd2-a6d4-7203435ba068@6c48a": {
+    "url": "db://assets/image/tiled/plants_1.png@6c48a",
+    "value": {
+      "depends": [
+        "033b4748-ea42-4dd2-a6d4-7203435ba068"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7efb10c0-fab7-4938-8ac5-d53bcccc6bc0@6c48a": {
+    "url": "db://assets/image/tiled/plants_2.png@6c48a",
+    "value": {
+      "depends": [
+        "7efb10c0-fab7-4938-8ac5-d53bcccc6bc0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "033b4748-ea42-4dd2-a6d4-7203435ba068@f9941": {
+    "url": "db://assets/image/tiled/plants_1.png@f9941",
+    "value": {
+      "depends": [
+        "033b4748-ea42-4dd2-a6d4-7203435ba068@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7efb10c0-fab7-4938-8ac5-d53bcccc6bc0@f9941": {
+    "url": "db://assets/image/tiled/plants_2.png@f9941",
+    "value": {
+      "depends": [
+        "7efb10c0-fab7-4938-8ac5-d53bcccc6bc0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4b9cfa6d-a1f4-4cbe-abe0-53a36706e662": {
+    "url": "db://assets/resources/Img",
+    "value": {},
+    "versionCode": 1
+  },
+  "7ca8ac01-3844-4a17-a6db-13544624f00e": {
+    "url": "db://assets/resources/Img/new_map.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f06ceca8-1020-4f4e-b37b-6ea2f96f757c": {
+    "url": "db://assets/resources/Img/plants_1.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "90d33659-6d2e-4f9b-9298-53c442a73f4a": {
+    "url": "db://assets/resources/Img/plants_2.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "f06ceca8-1020-4f4e-b37b-6ea2f96f757c@6c48a": {
+    "url": "db://assets/resources/Img/plants_1.png@6c48a",
+    "value": {
+      "depends": [
+        "f06ceca8-1020-4f4e-b37b-6ea2f96f757c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "90d33659-6d2e-4f9b-9298-53c442a73f4a@6c48a": {
+    "url": "db://assets/resources/Img/plants_2.png@6c48a",
+    "value": {
+      "depends": [
+        "90d33659-6d2e-4f9b-9298-53c442a73f4a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7ca8ac01-3844-4a17-a6db-13544624f00e@6c48a": {
+    "url": "db://assets/resources/Img/new_map.png@6c48a",
+    "value": {
+      "depends": [
+        "7ca8ac01-3844-4a17-a6db-13544624f00e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f06ceca8-1020-4f4e-b37b-6ea2f96f757c@f9941": {
+    "url": "db://assets/resources/Img/plants_1.png@f9941",
+    "value": {
+      "depends": [
+        "f06ceca8-1020-4f4e-b37b-6ea2f96f757c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "90d33659-6d2e-4f9b-9298-53c442a73f4a@f9941": {
+    "url": "db://assets/resources/Img/plants_2.png@f9941",
+    "value": {
+      "depends": [
+        "90d33659-6d2e-4f9b-9298-53c442a73f4a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7ca8ac01-3844-4a17-a6db-13544624f00e@f9941": {
+    "url": "db://assets/resources/Img/new_map.png@f9941",
+    "value": {
+      "depends": [
+        "7ca8ac01-3844-4a17-a6db-13544624f00e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "18e91858-7c91-406f-8f44-9bf550d09903": {
+    "url": "db://assets/TiledMap",
+    "value": {},
+    "versionCode": 1
+  },
+  "3d9cc47f-55f6-4daf-9508-71d16e1fae15": {
+    "url": "db://assets/TiledMap/map.tmx",
+    "value": {
+      "depends": [
+        "7ca8ac01-3844-4a17-a6db-13544624f00e@f9941"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9bd274cb-049d-4f34-bf5b-8a1aac98c48c": {
+    "url": "db://assets/resources/Img/plans",
+    "value": {},
+    "versionCode": 1
+  },
+  "3e0351c2-f5dd-4817-b1a1-c211b5e03dd0": {
+    "url": "db://assets/resources/Img/plans/plans_1_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "abc342eb-74b4-4e5b-8ae4-eb8ba439370b": {
+    "url": "db://assets/resources/Img/plans/plans_1_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "63e9357b-6fc5-4f42-a310-35c7e3fc39eb": {
+    "url": "db://assets/resources/Img/plans/plans_2_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "76b4b2ec-49a5-44f4-918b-7d5ea7ed404a": {
+    "url": "db://assets/resources/Img/plans/plans_2_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4740e517-e733-4f26-808a-5a90374923d4": {
+    "url": "db://assets/resources/Img/plans/plans_1_24.gif",
+    "value": {},
+    "versionCode": 1
+  },
+  "42970287-8420-4008-b3a1-163729be6195": {
+    "url": "db://assets/resources/Img/plans/plans_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "76b4b2ec-49a5-44f4-918b-7d5ea7ed404a@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_2_2.png@6c48a",
+    "value": {
+      "depends": [
+        "76b4b2ec-49a5-44f4-918b-7d5ea7ed404a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "abc342eb-74b4-4e5b-8ae4-eb8ba439370b@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_1_2.png@6c48a",
+    "value": {
+      "depends": [
+        "abc342eb-74b4-4e5b-8ae4-eb8ba439370b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "76b4b2ec-49a5-44f4-918b-7d5ea7ed404a@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_2_2.png@f9941",
+    "value": {
+      "depends": [
+        "76b4b2ec-49a5-44f4-918b-7d5ea7ed404a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d4125f48-8e99-4685-92e5-0ab328e3867c": {
+    "url": "db://assets/resources/Img/plans/plans_3_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "42970287-8420-4008-b3a1-163729be6195@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_3.png@6c48a",
+    "value": {
+      "depends": [
+        "42970287-8420-4008-b3a1-163729be6195"
+      ]
+    },
+    "versionCode": 1
+  },
+  "42970287-8420-4008-b3a1-163729be6195@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_3.png@f9941",
+    "value": {
+      "depends": [
+        "42970287-8420-4008-b3a1-163729be6195@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "30bc4c20-501f-454b-8b14-155883aa5019": {
+    "url": "db://assets/resources/Img/plans/plans_3_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "3e0351c2-f5dd-4817-b1a1-c211b5e03dd0@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_1_1.png@6c48a",
+    "value": {
+      "depends": [
+        "3e0351c2-f5dd-4817-b1a1-c211b5e03dd0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "abc342eb-74b4-4e5b-8ae4-eb8ba439370b@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_1_2.png@f9941",
+    "value": {
+      "depends": [
+        "abc342eb-74b4-4e5b-8ae4-eb8ba439370b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "64d82cd8-83c1-4b7a-86a3-baae74b04eac": {
+    "url": "db://assets/resources/Img/plans/plans_3_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "63e9357b-6fc5-4f42-a310-35c7e3fc39eb@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_2_1.png@6c48a",
+    "value": {
+      "depends": [
+        "63e9357b-6fc5-4f42-a310-35c7e3fc39eb"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3e0351c2-f5dd-4817-b1a1-c211b5e03dd0@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_1_1.png@f9941",
+    "value": {
+      "depends": [
+        "3e0351c2-f5dd-4817-b1a1-c211b5e03dd0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2e96fe84-d211-42f7-bc74-7478447a9a1c": {
+    "url": "db://assets/resources/Img/plans/plans_3_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d4125f48-8e99-4685-92e5-0ab328e3867c@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_3_1.png@6c48a",
+    "value": {
+      "depends": [
+        "d4125f48-8e99-4685-92e5-0ab328e3867c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "63e9357b-6fc5-4f42-a310-35c7e3fc39eb@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_2_1.png@f9941",
+    "value": {
+      "depends": [
+        "63e9357b-6fc5-4f42-a310-35c7e3fc39eb@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9068b5be-c623-4532-b57f-d1ae246bb4c5": {
+    "url": "db://assets/resources/Img/plans/plans_3_5.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d4125f48-8e99-4685-92e5-0ab328e3867c@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_3_1.png@f9941",
+    "value": {
+      "depends": [
+        "d4125f48-8e99-4685-92e5-0ab328e3867c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "61e2fbec-d10d-4ea5-bc66-20f16baf290e": {
+    "url": "db://assets/resources/Img/plans/plans_4_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "30bc4c20-501f-454b-8b14-155883aa5019@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_3_2.png@6c48a",
+    "value": {
+      "depends": [
+        "30bc4c20-501f-454b-8b14-155883aa5019"
+      ]
+    },
+    "versionCode": 1
+  },
+  "64d82cd8-83c1-4b7a-86a3-baae74b04eac@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_3_3.png@6c48a",
+    "value": {
+      "depends": [
+        "64d82cd8-83c1-4b7a-86a3-baae74b04eac"
+      ]
+    },
+    "versionCode": 1
+  },
+  "30bc4c20-501f-454b-8b14-155883aa5019@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_3_2.png@f9941",
+    "value": {
+      "depends": [
+        "30bc4c20-501f-454b-8b14-155883aa5019@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "07548b6e-30b0-4e17-8528-26af19284c44": {
+    "url": "db://assets/resources/Img/plans/plans_4_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2e96fe84-d211-42f7-bc74-7478447a9a1c@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_3_4.png@6c48a",
+    "value": {
+      "depends": [
+        "2e96fe84-d211-42f7-bc74-7478447a9a1c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "64d82cd8-83c1-4b7a-86a3-baae74b04eac@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_3_3.png@f9941",
+    "value": {
+      "depends": [
+        "64d82cd8-83c1-4b7a-86a3-baae74b04eac@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6e17acbe-6a91-48d8-be47-a83fb3ad64a0": {
+    "url": "db://assets/resources/Img/plans/plans_5_1.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9068b5be-c623-4532-b57f-d1ae246bb4c5@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_3_5.png@6c48a",
+    "value": {
+      "depends": [
+        "9068b5be-c623-4532-b57f-d1ae246bb4c5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2e96fe84-d211-42f7-bc74-7478447a9a1c@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_3_4.png@f9941",
+    "value": {
+      "depends": [
+        "2e96fe84-d211-42f7-bc74-7478447a9a1c@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a6cf910-38e7-46bf-972a-33c1ad50840d": {
+    "url": "db://assets/resources/Img/plans/plans_5_2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9068b5be-c623-4532-b57f-d1ae246bb4c5@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_3_5.png@f9941",
+    "value": {
+      "depends": [
+        "9068b5be-c623-4532-b57f-d1ae246bb4c5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "163cfab3-0ddb-4229-9c57-11524d933f73": {
+    "url": "db://assets/resources/Img/plans/plans_5_3.gif",
+    "value": {},
+    "versionCode": 1
+  },
+  "61e2fbec-d10d-4ea5-bc66-20f16baf290e@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_4_1.png@6c48a",
+    "value": {
+      "depends": [
+        "61e2fbec-d10d-4ea5-bc66-20f16baf290e"
+      ]
+    },
+    "versionCode": 1
+  },
+  "07548b6e-30b0-4e17-8528-26af19284c44@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_4_2.png@6c48a",
+    "value": {
+      "depends": [
+        "07548b6e-30b0-4e17-8528-26af19284c44"
+      ]
+    },
+    "versionCode": 1
+  },
+  "61e2fbec-d10d-4ea5-bc66-20f16baf290e@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_4_1.png@f9941",
+    "value": {
+      "depends": [
+        "61e2fbec-d10d-4ea5-bc66-20f16baf290e@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6e17acbe-6a91-48d8-be47-a83fb3ad64a0@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_5_1.png@6c48a",
+    "value": {
+      "depends": [
+        "6e17acbe-6a91-48d8-be47-a83fb3ad64a0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "07548b6e-30b0-4e17-8528-26af19284c44@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_4_2.png@f9941",
+    "value": {
+      "depends": [
+        "07548b6e-30b0-4e17-8528-26af19284c44@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6e17acbe-6a91-48d8-be47-a83fb3ad64a0@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_5_1.png@f9941",
+    "value": {
+      "depends": [
+        "6e17acbe-6a91-48d8-be47-a83fb3ad64a0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a6cf910-38e7-46bf-972a-33c1ad50840d@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_5_2.png@6c48a",
+    "value": {
+      "depends": [
+        "5a6cf910-38e7-46bf-972a-33c1ad50840d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5a6cf910-38e7-46bf-972a-33c1ad50840d@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_5_2.png@f9941",
+    "value": {
+      "depends": [
+        "5a6cf910-38e7-46bf-972a-33c1ad50840d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5c07e220-99ef-42e2-bc3b-0922d993294b": {
+    "url": "db://assets/resources/Img/plans/plans_1_24.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "97b1fcf7-eb85-4e98-bfb7-c8b1a850c531": {
+    "url": "db://assets/resources/Img/plans/plans_5_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5c07e220-99ef-42e2-bc3b-0922d993294b@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_1_24.png@6c48a",
+    "value": {
+      "depends": [
+        "5c07e220-99ef-42e2-bc3b-0922d993294b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "97b1fcf7-eb85-4e98-bfb7-c8b1a850c531@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_5_3.png@6c48a",
+    "value": {
+      "depends": [
+        "97b1fcf7-eb85-4e98-bfb7-c8b1a850c531"
+      ]
+    },
+    "versionCode": 1
+  },
+  "5c07e220-99ef-42e2-bc3b-0922d993294b@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_1_24.png@f9941",
+    "value": {
+      "depends": [
+        "5c07e220-99ef-42e2-bc3b-0922d993294b@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "97b1fcf7-eb85-4e98-bfb7-c8b1a850c531@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_5_3.png@f9941",
+    "value": {
+      "depends": [
+        "97b1fcf7-eb85-4e98-bfb7-c8b1a850c531@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6d220226-5ce9-40a2-8837-e10830ce7917": {
+    "url": "db://assets/resources/Img/plans/plans_1_2_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6d220226-5ce9-40a2-8837-e10830ce7917@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_1_2_4.png@6c48a",
+    "value": {
+      "depends": [
+        "6d220226-5ce9-40a2-8837-e10830ce7917"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6d220226-5ce9-40a2-8837-e10830ce7917@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_1_2_4.png@f9941",
+    "value": {
+      "depends": [
+        "6d220226-5ce9-40a2-8837-e10830ce7917@6c48a"
       ]
     },
     "versionCode": 1

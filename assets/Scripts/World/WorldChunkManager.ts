@@ -23,7 +23,7 @@ export class WorldChunkManager extends Component {
     chunkAssets: TiledMapAsset[] = [];
 
     @property
-    enableStreaming = true;
+    enableStreaming = false;
 
     private _resolver = new ChunkBiomeResolver();
     private _resolved: TiledMapAsset[] = [];
@@ -70,6 +70,7 @@ export class WorldChunkManager extends Component {
     }
 
     private _finishInit() {
+        // 保险保护：默认禁用流式 chunk，避免误加载失效 UUID 造成渲染异常。
         if (!this.enableStreaming || this._resolved.length === 0) {
             this._ready = false;
             return;

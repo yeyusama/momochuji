@@ -45,5 +45,6 @@
       "4": 42,
       "5": 30
     }
-  }
+  },
+  "custom_joint_texture_layouts": []
 }
