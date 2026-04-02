@@ -1315,11 +1315,7 @@
   },
   "a78b8a1d-fb25-4e44-876b-eec08cc37f18": {
     "url": "db://assets/res/map/map_1.tmx",
-    "value": {
-      "depends": [
-        "eea8842d-17f4-4106-8451-84db098bb71e@f9941"
-      ]
-    },
+    "value": {},
     "versionCode": 1
   },
   "31716788-fbcf-4351-9d4c-4453d1916e8b": {
@@ -1434,13 +1430,7 @@
   },
   "4aea1e34-9974-4ec4-ae59-a72ae170b226": {
     "url": "db://assets/res/map/map_1 - 副本.tmx",
-    "value": {
-      "depends": [
-        "f49d554b-9e4c-4991-a158-a51332ee9810@f9941",
-        "83befa20-acaa-40c1-8903-82589a5d50eb@f9941",
-        "31716788-fbcf-4351-9d4c-4453d1916e8b@f9941"
-      ]
-    },
+    "value": {},
     "versionCode": 1
   },
   "033b4748-ea42-4dd2-a6d4-7203435ba068": {
@@ -2013,6 +2003,22 @@
     "value": {
       "depends": [
         "6d220226-5ce9-40a2-8837-e10830ce7917@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "aef09d71-f393-42df-9c6c-74941c2be70a": {
+    "url": "db://assets/resources/Img/plans/plans_3_6.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "aef09d71-f393-42df-9c6c-74941c2be70a@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_3_6.png@6c48a",
+    "value": {
+      "depends": [
+        "aef09d71-f393-42df-9c6c-74941c2be70a"
       ]
     },
     "versionCode": 1
