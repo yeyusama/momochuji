@@ -11,6 +11,7 @@ import {
 import { BattleContext } from '../BattleContext.ts';
 import { ChunkGridConfig, chunkPixelHeight, chunkPixelWidth } from '../Config/ChunkGridConfig.ts';
 import { ChunkBiomeResolver } from './ChunkBiomeResolver.ts';
+import { ChunkDecorationService } from './ProcGen/ChunkDecorationService.ts';
 
 const { ccclass, property } = _decorator;
 
@@ -23,7 +24,14 @@ export class WorldChunkManager extends Component {
     chunkAssets: TiledMapAsset[] = [];
 
     @property
-    enableStreaming = false;
+    enableStreaming = true;
+
+    /** 世界种子：相同种子下噪声与装饰分布一致 */
+    @property
+    worldSeed = 20260213;
+
+    @property
+    useProceduralDecor = true;
 
     private _resolver = new ChunkBiomeResolver();
     private _resolved: TiledMapAsset[] = [];
@@ -36,9 +44,23 @@ export class WorldChunkManager extends Component {
     private _chunkW = 0;
     private _chunkH = 0;
 
+    private _decor: ChunkDecorationService | null = null;
+    private _decorApplyPending = false;
+    private _decorRebuildQueued = false;
+    /** 所有装饰物的统一根节点，保证在底图 chunk 之上渲染 */
+    private _decorRoot: Node | null = null;
+
     onLoad() {
         this._chunkW = chunkPixelWidth();
         this._chunkH = chunkPixelHeight();
+
+        if (this.useProceduralDecor) {
+            this._decor = new ChunkDecorationService(this.worldSeed);
+            this._decor.startLoad(() => {
+                this._decorApplyPending = true;
+            });
+        }
+
         if (this.chunkAssets.length > 0) {
             this._resolved = this.chunkAssets.filter((a) => !!a);
             this._finishInit();
@@ -70,22 +92,44 @@ export class WorldChunkManager extends Component {
     }
 
     private _finishInit() {
-        // 保险保护：默认禁用流式 chunk，避免误加载失效 UUID 造成渲染异常。
         if (!this.enableStreaming || this._resolved.length === 0) {
             this._ready = false;
             return;
         }
         this._ready = true;
         this._hideLegacyMap();
+
+        // 创建统一的装饰根节点（须始终在兄弟节点中排最后，否则后创建的 Chunk 会盖住装饰）
+        if (!this._decorRoot) {
+            this._decorRoot = new Node('DecorRoot');
+            this._decorRoot.layer = Layers.Enum.UI_2D;
+            this.node.addChild(this._decorRoot);
+            if (this._decor) {
+                this._decor.setRoot(this._decorRoot);
+            }
+        }
+
         const r = ChunkGridConfig.loadRadius;
         const n = (2 * r + 1) * (2 * r + 1);
         for (let i = 0; i < n; i++) {
             this._pool.push(this._createChunkNode());
         }
+
+        this._ensureDecorRootOnTop();
+    }
+
+    /** 保证 DecorRoot 在所有 Chunk 之上渲染（后添加的子节点会盖住先添加的） */
+    private _ensureDecorRootOnTop() {
+        if (!this._decorRoot?.isValid) return;
+        this._decorRoot.setSiblingIndex(this.node.children.length - 1);
     }
 
     private _hideLegacyMap() {
-        const legacy = this.node.parent?.getChildByName('Map');
+        const parent = this.node.parent;
+        const legacy =
+            parent?.getChildByName('map') ??
+            parent?.getChildByName('Map') ??
+            this.node.parent?.parent?.getChildByName('map');
         if (legacy) {
             legacy.active = false;
         }
@@ -99,6 +143,7 @@ export class WorldChunkManager extends Component {
         ui.setAnchorPoint(0.5, 0.5);
         n.addComponent(TiledMap);
         this.node.addChild(n);
+        this._ensureDecorRootOnTop();
         n.active = false;
         return n;
     }
@@ -106,6 +151,11 @@ export class WorldChunkManager extends Component {
     update() {
         if (!this._ready || !BattleContext.ndPlayer?.isValid) {
             return;
+        }
+
+        if (this._decorApplyPending && this._decor?.isReady) {
+            this._decorApplyPending = false;
+            this._queueDecorRebuild();
         }
 
         const wx = BattleContext.ndPlayer.worldPosition.x;
@@ -124,6 +174,14 @@ export class WorldChunkManager extends Component {
         return `${cx},${cy}`;
     }
 
+    private _parseKey(key: ChunkKey): { cx: number; cy: number } {
+        if (key == null || typeof key !== 'string') {
+            return { cx: 0, cy: 0 };
+        }
+        const [a, b] = key.split(',').map(Number);
+        return { cx: a, cy: b };
+    }
+
     private _refresh(centerX: number, centerY: number) {
         const r = ChunkGridConfig.loadRadius;
         const needed = new Set<ChunkKey>();
@@ -133,11 +191,16 @@ export class WorldChunkManager extends Component {
             }
         }
 
-        for (const [key, node] of [...this._active.entries()]) {
+        // 避免微信等部分环境下 for...of 解构 Map 项时 key 异常为 undefined
+        const toRelease: Array<{ key: ChunkKey; node: Node }> = [];
+        this._active.forEach((node, key) => {
             if (!needed.has(key)) {
-                this._release(node);
-                this._active.delete(key);
+                toRelease.push({ key, node });
             }
+        });
+        for (const { key, node } of toRelease) {
+            this._release(key, node);
+            this._active.delete(key);
         }
 
         for (let dy = -r; dy <= r; dy++) {
@@ -153,11 +216,38 @@ export class WorldChunkManager extends Component {
                 const asset = this._resolved[biome] ?? this._resolved[0];
                 const tm = node.getComponent(TiledMap)!;
                 tm.tmxAsset = asset;
+                // 关闭瓦片裁剪，避免 chunk 边界出现 1px 缝线/颜色差（常见原因是 culling 在相邻 chunk 边缘裁掉像素）
+                (tm as any).enableCulling = false;
+                (tm as any).cleanupImageCache = false;
                 node.setPosition(cx * this._chunkW, cy * this._chunkH, 0);
                 node.active = true;
                 this._active.set(key, node);
             }
         }
+
+        // 先让这一轮底图切换完成，再在下一帧统一绘制装饰物，避免“底图覆盖装饰/排序抖动”
+        this._queueDecorRebuild();
+    }
+
+    private _applyDecorToChunk(node: Node, cx: number, cy: number) {
+        if (!this.useProceduralDecor || !this._decor?.isReady) return;
+        this._decor.populateChunkDecor(node, cx, cy, this.worldSeed);
+    }
+
+    private _queueDecorRebuild() {
+        if (!this.useProceduralDecor) return;
+        if (!this._decor || !this._decor.isReady) return;
+        if (this._decorRebuildQueued) return;
+        this._decorRebuildQueued = true;
+
+        // 下一帧统一刷装饰
+        this.scheduleOnce(() => {
+            this._decorRebuildQueued = false;
+            this._active.forEach((node, key) => {
+                const { cx, cy } = this._parseKey(key);
+                this._applyDecorToChunk(node, cx, cy);
+            });
+        }, 0);
     }
 
     private _acquire(): Node {
@@ -168,7 +258,9 @@ export class WorldChunkManager extends Component {
         return this._createChunkNode();
     }
 
-    private _release(n: Node) {
+    private _release(key: ChunkKey, n: Node) {
+        const { cx, cy } = this._parseKey(key);
+        this._decor?.clearChunkDecorForChunk(cx, cy);
         n.active = false;
         this._pool.push(n);
     }

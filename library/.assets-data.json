@@ -1609,9 +1609,7 @@
   },
   "42970287-8420-4008-b3a1-163729be6195": {
     "url": "db://assets/resources/Img/plans/plans_3.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "76b4b2ec-49a5-44f4-918b-7d5ea7ed404a@6c48a": {
@@ -1759,9 +1757,7 @@
   },
   "61e2fbec-d10d-4ea5-bc66-20f16baf290e": {
     "url": "db://assets/resources/Img/plans/plans_4_1.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "30bc4c20-501f-454b-8b14-155883aa5019@6c48a": {
@@ -1793,9 +1789,7 @@
   },
   "07548b6e-30b0-4e17-8528-26af19284c44": {
     "url": "db://assets/resources/Img/plans/plans_4_2.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "2e96fe84-d211-42f7-bc74-7478447a9a1c@6c48a": {
@@ -1941,9 +1935,7 @@
   },
   "97b1fcf7-eb85-4e98-bfb7-c8b1a850c531": {
     "url": "db://assets/resources/Img/plans/plans_5_3.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "5c07e220-99ef-42e2-bc3b-0922d993294b@6c48a": {
@@ -2021,6 +2013,151 @@
         "aef09d71-f393-42df-9c6c-74941c2be70a"
       ]
     },
+    "versionCode": 1
+  },
+  "2ca2146c-d0b3-44a7-85f0-c52e4538a949": {
+    "url": "db://assets/Scripts/World/InfiniteWorldBootstrap.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "792fb2ec-c671-4dc2-acb1-d48765cfe523": {
+    "url": "db://assets/Scripts/World/Noise",
+    "value": {},
+    "versionCode": 1
+  },
+  "207c70bc-46cc-4ad1-9190-7d7cfdf80828": {
+    "url": "db://assets/Scripts/World/ProcGen",
+    "value": {},
+    "versionCode": 1
+  },
+  "709d160c-0dbe-423f-a96a-d7af05eb357f": {
+    "url": "db://assets/Scripts/World/Noise/PerlinNoise2D.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "0fdcab8e-3e02-48f4-a07c-2404a04237db": {
+    "url": "db://assets/Scripts/World/ProcGen/ChunkDecorationService.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f5162e58-fd6c-4ddf-852a-981c56ab9f30": {
+    "url": "db://assets/Scripts/World/ProcGen/DecorClassifier.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c7b84ed8-f054-422e-8d45-ddfcdc2456c9": {
+    "url": "db://assets/Scripts/World/ProcGen/NutrientField.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "ea9ad5bb-16db-4254-9b34-4d566cc852ad": {
+    "url": "db://assets/Scripts/World/ProcGen/WorldEnvironmentSampler.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "89f50d83-3322-4764-9ccd-81b6f997e6db": {
+    "url": "db://assets/resources/Img/plans/plans_1_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c4be469d-c105-4a0c-8a24-16feb7b9f129": {
+    "url": "db://assets/resources/Img/plans/plans_1_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bffa371d-5c7b-44fa-bceb-30c2853a7403": {
+    "url": "db://assets/resources/Img/plans/plans_2_3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "c2f96d2e-5382-4546-ac66-c4e4f0c03ce2": {
+    "url": "db://assets/resources/Img/plans/plans_2_4.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bffa371d-5c7b-44fa-bceb-30c2853a7403@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_2_3.png@6c48a",
+    "value": {
+      "depends": [
+        "bffa371d-5c7b-44fa-bceb-30c2853a7403"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c2f96d2e-5382-4546-ac66-c4e4f0c03ce2@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_2_4.png@6c48a",
+    "value": {
+      "depends": [
+        "c2f96d2e-5382-4546-ac66-c4e4f0c03ce2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "89f50d83-3322-4764-9ccd-81b6f997e6db@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_1_3.png@6c48a",
+    "value": {
+      "depends": [
+        "89f50d83-3322-4764-9ccd-81b6f997e6db"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c4be469d-c105-4a0c-8a24-16feb7b9f129@6c48a": {
+    "url": "db://assets/resources/Img/plans/plans_1_4.png@6c48a",
+    "value": {
+      "depends": [
+        "c4be469d-c105-4a0c-8a24-16feb7b9f129"
+      ]
+    },
+    "versionCode": 1
+  },
+  "89f50d83-3322-4764-9ccd-81b6f997e6db@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_1_3.png@f9941",
+    "value": {
+      "depends": [
+        "89f50d83-3322-4764-9ccd-81b6f997e6db@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c2f96d2e-5382-4546-ac66-c4e4f0c03ce2@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_2_4.png@f9941",
+    "value": {
+      "depends": [
+        "c2f96d2e-5382-4546-ac66-c4e4f0c03ce2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "c4be469d-c105-4a0c-8a24-16feb7b9f129@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_1_4.png@f9941",
+    "value": {
+      "depends": [
+        "c4be469d-c105-4a0c-8a24-16feb7b9f129@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bffa371d-5c7b-44fa-bceb-30c2853a7403@f9941": {
+    "url": "db://assets/resources/Img/plans/plans_2_3.png@f9941",
+    "value": {
+      "depends": [
+        "bffa371d-5c7b-44fa-bceb-30c2853a7403@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "3192c206-3748-47c3-af33-aec389e6b6e1": {
+    "url": "db://assets/Scripts/Config/WorldProcGenConfig.ts",
+    "value": {},
     "versionCode": 1
   }
 }

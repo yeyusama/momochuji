@@ -8,6 +8,7 @@ import { Util } from './Util.ts';
 import { Monster } from './JuniorMonster.ts';
 import { BattleConfig } from './Config/BattleConfig.ts';
 import { MonsterConfig } from './Config/MonsterConfig.ts';
+import { InfiniteWorldBootstrap } from './World/InfiniteWorldBootstrap.ts';
 
 const { ccclass, property } = _decorator;
 
@@ -34,11 +35,12 @@ export class Battle extends Component {
         BattleContext.ndTextParent = createSubNode('TextParent')
         BattleContext.ndWeapon = createSubNode('Weapon')
 
-
-        // 创建武器节点
-
-        // 临时禁用流式 chunk 地图；当前仅使用场景中的 Map 节点渲染单张地图。
-
+        const worldRoot = new Node('InfiniteWorldRoot');
+        worldRoot.layer = Layers.Enum.UI_2D;
+        const mapNode = this.node.getChildByName('map');
+        const insertAt = mapNode ? mapNode.getSiblingIndex() : 0;
+        this.node.insertChild(worldRoot, insertAt);
+        worldRoot.addComponent(InfiniteWorldBootstrap);
     }
 
     protected onEnable(): void {
