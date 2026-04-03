@@ -513,11 +513,11 @@
       "uuid": "06998c6d-06fe-4b0a-95a7-7f82184887ac"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene": {
-      "time": 1774547244564.645,
+      "time": 1775192297889.5984,
       "uuid": "7cfc156a-42c5-4bf5-87fe-c73c582d8d68"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts": {
-      "time": 1774412198991.464,
+      "time": 1775193020545.4321,
       "uuid": "7d9d65af-00a8-4aef-9eb8-2276ae2cd0df"
     },
     "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI": {
@@ -593,7 +593,7 @@
       "uuid": "d7c04997-6edb-4d0a-8270-80f388c6703b"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Start.ts": {
-      "time": 1773842773209.1165,
+      "time": 1775201347053.7017,
       "uuid": "bac6b7f2-152a-4059-be56-bf2225d99503"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Surround.ts": {
@@ -731,7 +731,7 @@
       "uuid": "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\start.scene": {
-      "time": 1767945747268.0596,
+      "time": 1775192195215.2566,
       "uuid": "e327fdd3-ca25-415f-b895-e5f412c9e85f"
     },
     "D:\\TheIdeal\\momochuji\\assets\\image\\payer\\dead0.png": {
@@ -1306,6 +1306,20 @@
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config\\WorldProcGenConfig.ts": {
       "time": 1775152489868.965,
       "uuid": "3192c206-3748-47c3-af33-aec389e6b6e1"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene\\Home.scene.meta": {
+      "time": 1775192285788.8599
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\scene\\Home.scene": {
+      "time": 1775200919671.9524,
+      "uuid": "95e26ce0-0ada-4e08-8b2b-c96c6b391083"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\SpriteStandLoop.ts.meta": {
+      "time": 1775193020545.4321
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\SpriteStandLoop.ts": {
+      "time": 1775193020546.7976,
+      "uuid": "7c9e1a2b-3d4f-5e6a-9b0c-1d2e3f4a5b6c"
     }
   },
   "missing": {
@@ -1543,6 +1557,11 @@
       "path": "D:\\TheIdeal\\momochuji\\assets\\resources\\Img\\plans\\plans_5_3.png",
       "time": 1774631418111.1987,
       "removeTime": 1775149505387
+    },
+    "95e26ce0-0ada-4e08-8b2b-c96c6b391083": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\scene\\HOME.scene",
+      "time": 1775192285787.8428,
+      "removeTime": 1775192297887
     }
   }
 }

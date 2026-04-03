@@ -8,7 +8,9 @@ export class Start extends Component {
     start() {
         
         Globals.init().then(() => {
-            director.loadScene('battle');
+            this.scheduleOnce(() => {
+                director.loadScene('Home');
+            }, 2);
         })
     }
 
