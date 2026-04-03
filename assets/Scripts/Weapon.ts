@@ -15,8 +15,11 @@ export class Weapon extends Component {
 
     resist: number = WeaponConfig.arrow.motion.resist;
 
+    /** 已命中并回收，避免同一帧多次碰撞重复入池 */
+    private _spent = false;
+
     protected onEnable(): void {
-        
+        this._spent = false;
     }
 
     protected onDisable(): void {
@@ -34,10 +37,17 @@ export class Weapon extends Component {
             this.speed -= this.resist;
             // 武器卸载 飞行速度小于等于0
             if(this.speed <= 0) {
-                // this.node.destroy();
-                PoolManager.instance.put(this.node); 
+                PoolManager.instance.put(this.node);
             }
         }
+    }
+
+    /** 命中敌人后立刻停止飞行并回收到对象池（非穿透） */
+    recycleAfterHit(): void {
+        if (this._spent || !this.node?.isValid) return;
+        this._spent = true;
+        this.isMoveing = false;
+        PoolManager.instance.put(this.node);
     }
 }
 

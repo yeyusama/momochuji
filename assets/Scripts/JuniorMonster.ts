@@ -189,15 +189,18 @@ export class Monster extends Component {
         // 只在两个碰撞体开始接触时被调用一次
         if(otherCollider.group === Constant.ColliderGroup.PLAYER_WEAPON) {
             switch (otherCollider.tag) {
-                case Constant.WeaponTag.ARROWHEAAD:
+                case Constant.WeaponTag.ARROWHEAAD: {
+                    const wp = otherCollider.node.getComponent(Weapon);
+                    if (!wp || !otherCollider.node.isValid) break;
                     Util.showText(
-                        `${otherCollider.node.getComponent(Weapon).attack}`,
-                        this.node.worldPosition, 
+                        `${wp.attack}`,
+                        this.node.worldPosition,
                         BattleContext.ndTextParent
                     );
-                    // 受伤
-                    this.hurt(otherCollider.node.getComponent(Weapon).attack)
+                    this.hurt(wp.attack);
+                    wp.recycleAfterHit();
                     break;
+                }
 
                 case Constant.WeaponTag.SWORD:
                     Util.showText(

@@ -10,7 +10,7 @@ export const WeaponConfig = {
         },
         motion: {
             speed: 10,              // 飞行速度
-            resist: 0.1,            // 阻力（每帧速度衰减）
+            resist: 0.01       // 阻力（每帧速度衰减）
         },
     },
 
