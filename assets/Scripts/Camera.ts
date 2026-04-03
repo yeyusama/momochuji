@@ -1,5 +1,6 @@
 import { _decorator, Component, Vec3, v3 } from 'cc';
 import { BattleContext } from './BattleContext.ts';
+import { BattlePause } from './BattlePause.ts';
 const { ccclass, property } = _decorator;
 
 @ccclass('Camera')
@@ -20,6 +21,7 @@ export class Camera extends Component {
     }
 
     update(deltaTime: number) {
+        if (BattlePause.isPaused) return;
         if(!BattleContext.ndPlayer || !BattleContext.ndPlayer.isValid) {
             return
         }

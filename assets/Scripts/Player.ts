@@ -12,6 +12,7 @@ import { Camera as FollowCamera } from './Camera.ts';
 
 import { PlayerConfig } from './Config/PlayerConfig.ts';
 import { WeaponConfig } from './Config/WeaponConfig.ts';
+import { BattlePause } from './BattlePause.ts';
 const { ccclass, property } = _decorator;
 
 @ccclass('Player')
@@ -81,6 +82,7 @@ export class Player extends Component {
 
         // 
         this.schedule(() => {
+            if (BattlePause.isPaused) return;
             const nearestNode = this.getNearestMonster();
             if (nearestNode) {
                 // radian
@@ -90,6 +92,7 @@ export class Player extends Component {
     }
 
     update(deltaTime: number) {
+        if (BattlePause.isPaused) return;
 
         let dx = 0;
         let dy = 0;
@@ -192,6 +195,7 @@ export class Player extends Component {
         const tw = tween(this.node)
         .delay(WeaponConfig.arrow.cast.delay)
         .call(() => {
+            if (BattlePause.isPaused) return;
             const ndArrow = Globals.getNode(Constant.PrefabUrl.WEAPON_ARROWHEAAD, BattleContext.ndWeapon);
             ndArrow.worldPosition = this.node.worldPosition;
             
@@ -246,6 +250,7 @@ export class Player extends Component {
         const tw = tween(this.node)
             .delay(WeaponConfig.fireball.cast.delay)
             .call(() => {
+                if (BattlePause.isPaused) return;
                 const nearestMonster = this.getNearestMonster();
                 const baseDir = nearestMonster
                     ? Util.getRadian(this.node.worldPosition, nearestMonster.worldPosition)
@@ -271,7 +276,10 @@ export class Player extends Component {
     startLightningChain() {
         const tw = tween(this.node)
             .delay(WeaponConfig.lightningChain.cast.delay)
-            .call(() => this.castLightningChain());
+            .call(() => {
+                if (BattlePause.isPaused) return;
+                this.castLightningChain();
+            });
 
         tween(this.node).repeatForever(tw).start();
     }

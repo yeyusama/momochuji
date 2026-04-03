@@ -5,6 +5,7 @@ import { WeaponConfig } from './Config/WeaponConfig.ts';
 import { PlayerConfig } from './Config/PlayerConfig.ts';
 import { Sword } from './Sword.ts';
 import { Player } from './Player.ts';
+import { BattlePause } from './BattlePause.ts';
 
 const { ccclass, property } = _decorator;
 
@@ -45,6 +46,7 @@ export class Surround extends Component {
     }
 
     update(deltaTime: number) {
+        if (BattlePause.isPaused) return;
         if (!this.isMoveing) {
             return;
         }

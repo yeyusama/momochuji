@@ -28,13 +28,20 @@
         "cd36f408-1055-4a76-a55d-073f38bfc0c4@f9941",
         "19af67c7-4593-4481-a6f9-233e568801cf@f9941",
         "de2c5d27-3719-4ae9-8306-2728c7609dcf@f9941",
-        "386c6ffa-dcf8-4f00-9a46-cc6300c26e66@f9941"
+        "386c6ffa-dcf8-4f00-9a46-cc6300c26e66@f9941",
+        "7e815feb-cf41-482d-be68-04e1cdf61510@f9941",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "b5475517-23b9-4873-bc1a-968d96616081"
       ],
       "dependScripts": [
         "d7253f2d-14fa-4c3e-8a90-2b586c868fb2",
         "adbac7e2-81b6-4d17-8284-357914d2ad50",
         "681020b2-d4d5-4d88-9444-fa8c2bfdebb8",
-        "659ad14a-d779-4b5b-9e43-74976e6dadfa"
+        "23798e94-8dfd-4218-9970-9ae9182e70bf",
+        "659ad14a-d779-4b5b-9e43-74976e6dadfa",
+        "b2c3d4e5-f6a7-4890-bcde-f12345678901"
       ]
     },
     "versionCode": 1
@@ -1320,23 +1327,17 @@
   },
   "31716788-fbcf-4351-9d4c-4453d1916e8b": {
     "url": "db://assets/image/tiled/01-1-1.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "f49d554b-9e4c-4991-a158-a51332ee9810": {
     "url": "db://assets/image/tiled/01-1.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "83befa20-acaa-40c1-8903-82589a5d50eb": {
     "url": "db://assets/image/tiled/01.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "f49d554b-9e4c-4991-a158-a51332ee9810@6c48a": {
@@ -1395,9 +1396,7 @@
   },
   "eea8842d-17f4-4106-8451-84db098bb71e": {
     "url": "db://assets/image/tiled/new_map.png",
-    "value": {
-      "depends": []
-    },
+    "value": {},
     "versionCode": 1
   },
   "355e4fcd-869d-490f-b69c-adba1b19aaf7": {
@@ -2168,16 +2167,70 @@
         "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
         "bf4c97b9-9c2b-4370-aed4-09fe26ebebcf@f9941",
         "c2039067-1d98-4443-b5ac-de60e66985cf@f9941",
-        "c999952a-3e5d-4952-94c9-061b01d1b900@f9941"
+        "c999952a-3e5d-4952-94c9-061b01d1b900@f9941",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941"
       ],
       "dependScripts": [
-        "7c9e1a2b-3d4f-5e6a-9b0c-1d2e3f4a5b6c"
+        "7c9e1a2b-3d4f-5e6a-9b0c-1d2e3f4a5b6c",
+        "a8f3c2d1-4e5b-6a7c-8d9e-0f1a2b3c4d5e"
       ]
     },
     "versionCode": 1
   },
   "7c9e1a2b-3d4f-5e6a-9b0c-1d2e3f4a5b6c": {
     "url": "db://assets/Scripts/SpriteStandLoop.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "a8f3c2d1-4e5b-6a7c-8d9e-0f1a2b3c4d5e": {
+    "url": "db://assets/Scripts/HomeStartGame.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "baacd91f-dd2c-4fc8-9884-7e7b37fa91c7": {
+    "url": "db://assets/image/icons",
+    "value": {},
+    "versionCode": 1
+  },
+  "7e815feb-cf41-482d-be68-04e1cdf61510": {
+    "url": "db://assets/image/icons/setting.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7e815feb-cf41-482d-be68-04e1cdf61510@6c48a": {
+    "url": "db://assets/image/icons/setting.png@6c48a",
+    "value": {
+      "depends": [
+        "7e815feb-cf41-482d-be68-04e1cdf61510"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7e815feb-cf41-482d-be68-04e1cdf61510@f9941": {
+    "url": "db://assets/image/icons/setting.png@f9941",
+    "value": {
+      "depends": [
+        "7e815feb-cf41-482d-be68-04e1cdf61510@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "23798e94-8dfd-4218-9970-9ae9182e70bf": {
+    "url": "db://assets/Scripts/BattlePauseMenu.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "b2c3d4e5-f6a7-4890-bcde-f12345678901": {
+    "url": "db://assets/Scripts/BattleMenuHudMount.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c3d4e5f6-a7b8-4901-cdef-123456789012": {
+    "url": "db://assets/Scripts/BattlePause.ts",
     "value": {},
     "versionCode": 1
   }

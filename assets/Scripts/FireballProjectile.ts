@@ -3,6 +3,7 @@ import { Constant } from './Constant.ts';
 import { BattleContext } from './BattleContext.ts';
 import { Util } from './Util.ts';
 import { Monster } from './JuniorMonster.ts';
+import { BattlePause } from './BattlePause.ts';
 import { WeaponConfig } from './Config/WeaponConfig.ts';
 import { PlayerConfig } from './Config/PlayerConfig.ts';
 
@@ -62,6 +63,7 @@ export class FireballProjectile extends Component {
   }
 
   update(dt: number) {
+    if (BattlePause.isPaused) return;
     this._life += dt;
     if (this._life >= this.lifetime) {
       this.despawn();

@@ -9,6 +9,7 @@ import {
     UITransform,
 } from 'cc';
 import { BattleContext } from '../BattleContext.ts';
+import { BattlePause } from '../BattlePause.ts';
 import { ChunkGridConfig, chunkPixelHeight, chunkPixelWidth } from '../Config/ChunkGridConfig.ts';
 import { ChunkBiomeResolver } from './ChunkBiomeResolver.ts';
 import { ChunkDecorationService } from './ProcGen/ChunkDecorationService.ts';
@@ -150,6 +151,9 @@ export class WorldChunkManager extends Component {
 
     update() {
         if (!this._ready || !BattleContext.ndPlayer?.isValid) {
+            return;
+        }
+        if (BattlePause.isPaused) {
             return;
         }
 

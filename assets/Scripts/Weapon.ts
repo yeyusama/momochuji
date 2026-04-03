@@ -1,4 +1,5 @@
 import { _decorator, Component } from 'cc';
+import { BattlePause } from './BattlePause.ts';
 import { Util } from './Util.ts';
 import { PoolManager } from './PoolManager.ts';
 import { WeaponConfig } from './Config/WeaponConfig.ts';
@@ -31,6 +32,7 @@ export class Weapon extends Component {
     }
 
     update(deltaTime: number) {
+        if (BattlePause.isPaused) return;
         if(this.isMoveing) {
             Util.moveNode(this.node, this.moveDirection, this.speed);
 

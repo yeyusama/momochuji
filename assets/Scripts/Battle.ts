@@ -9,6 +9,7 @@ import { Monster } from './JuniorMonster.ts';
 import { BattleConfig } from './Config/BattleConfig.ts';
 import { MonsterConfig } from './Config/MonsterConfig.ts';
 import { InfiniteWorldBootstrap } from './World/InfiniteWorldBootstrap.ts';
+import { BattlePause } from './BattlePause.ts';
 
 const { ccclass, property } = _decorator;
 
@@ -81,6 +82,7 @@ export class Battle extends Component {
         // 微信小游戏构建下资源初始化时序更严格，必须确保预制体已加载
         Globals.init().then(() => this._startGame());
         this.schedule(() => {
+            if (BattlePause.isPaused) return;
             // 每5秒打印一次怪物数量
             const children = BattleContext.ndMonsterParent.children;
 
@@ -109,6 +111,7 @@ export class Battle extends Component {
     }
 
     private checkAndSpawnMonsters() {
+        if (BattlePause.isPaused) return;
         const count = BattleContext.ndMonsterParent.children.length;
         if (count < BattleConfig.minMonsterCount) {
             this.spawnMonsters(BattleConfig.spawnCount);

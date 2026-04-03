@@ -1,4 +1,5 @@
 import { _decorator, Component, Node, Vec2, Vec3, v2, UITransform, Camera, v3, input, Input, EventTouch, view, UIOpacity, tween } from 'cc';
+import { BattlePause } from './BattlePause.ts';
 const { ccclass, property } = _decorator;
 
 @ccclass('Joystick')
@@ -78,6 +79,7 @@ export class Joystick extends Component {
    * 3) 淡入显示摇杆
    */
   private onTouchStart(e: EventTouch) {
+    if (BattlePause.isPaused) return;
     const id = e.getID();
     const screenPos = e.getLocation();
     const winSize = view.getVisibleSize();
@@ -119,6 +121,7 @@ export class Joystick extends Component {
    * 触摸移动：以摇杆背景为中心计算偏移
    */
   private onTouchMove(e: EventTouch) {
+    if (BattlePause.isPaused) return;
     if (!this.active) return;
     if (this.touchId !== e.getID()) return;
 
@@ -174,6 +177,7 @@ export class Joystick extends Component {
    * 4) 淡出动画（但不隐藏，保持初始位置可见）
    */
   private onTouchEnd(e: EventTouch) {
+    if (BattlePause.isPaused) return;
     if (!this.active) return;
     if (this.touchId !== null && this.touchId !== e.getID()) return;
 
@@ -198,5 +202,24 @@ export class Joystick extends Component {
   onTouchEvent(listener: Function, target?: any) {
     this.listener = listener
     this.target = target
+  }
+
+  /** 打开暂停菜单时强制复位，避免摇杆停在按下状态 */
+  resetForPause(): void {
+    if (!this.active) {
+      this.dir.set(0, 0);
+      if (this.listener) this.listener.call(this.target, 0);
+      return;
+    }
+    this.touchId = null;
+    this.active = false;
+    this.dir.set(0, 0);
+    this.node.setPosition(this.originPos);
+    this.stick.setPosition(0, 0, 0);
+    this.centerPos = this.originPos.clone();
+    if (this.listener) {
+      this.listener.call(this.target, 0);
+    }
+    tween(this.opacity).to(0.2, { opacity: 100 }).start();
   }
 }

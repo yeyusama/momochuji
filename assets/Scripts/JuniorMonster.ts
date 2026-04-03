@@ -6,6 +6,7 @@ import { Weapon } from './Weapon.ts';
 import { Sword } from './Sword.ts';
 import { Globals } from './Globals.ts';
 import { MonsterConfig } from './Config/MonsterConfig.ts';
+import { BattlePause } from './BattlePause.ts';
 const { ccclass, property } = _decorator;
 
 @ccclass('Monster')
@@ -109,6 +110,8 @@ export class Monster extends Component {
     }
 
     update(deltaTime: number) {
+        if (BattlePause.isPaused) return;
+
         // 硬直状态处理
         if (this.isStunned) {
             this.stunTimer -= deltaTime;

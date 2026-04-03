@@ -501,7 +501,7 @@
       "uuid": "cddb2b27-773d-4c0f-85ce-a52d1c0f8a6a"
     },
     "D:\\TheIdeal\\momochuji\\assets\\image": {
-      "time": 1774417240376.5168,
+      "time": 1775228728506.852,
       "uuid": "dde75832-61eb-4245-afd8-e6eab39b1293"
     },
     "D:\\TheIdeal\\momochuji\\assets\\res": {
@@ -517,7 +517,7 @@
       "uuid": "7cfc156a-42c5-4bf5-87fe-c73c582d8d68"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts": {
-      "time": 1775193020545.4321,
+      "time": 1775231934091.7405,
       "uuid": "7d9d65af-00a8-4aef-9eb8-2276ae2cd0df"
     },
     "D:\\TheIdeal\\momochuji\\assets\\AssetsPackage\\GUI": {
@@ -557,7 +557,7 @@
       "uuid": "360d17ab-9a61-442f-9c8f-c04af29f50ff"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Battle.ts": {
-      "time": 1775149305223.2134,
+      "time": 1775231856245.2126,
       "uuid": "659ad14a-d779-4b5b-9e43-74976e6dadfa"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattleContext.ts": {
@@ -565,7 +565,7 @@
       "uuid": "e1fd39b3-75c5-4387-aa2b-7175840f8f6e"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Camera.ts": {
-      "time": 1774373215042.5813,
+      "time": 1775231858915.5405,
       "uuid": "d7253f2d-14fa-4c3e-8a90-2b586c868fb2"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Constant.ts": {
@@ -577,15 +577,15 @@
       "uuid": "306c4e57-2e4b-4185-81a9-2191623122a5"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Joystick.ts": {
-      "time": 1760513393765.6602,
+      "time": 1775231895490.2168,
       "uuid": "adbac7e2-81b6-4d17-8284-357914d2ad50"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\JuniorMonster.ts": {
-      "time": 1775189875926.1306,
+      "time": 1775231801142.1812,
       "uuid": "247bfcf4-ae47-450c-8ec2-b2fb8543096d"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Player.ts": {
-      "time": 1774412198991.464,
+      "time": 1775231747394.2673,
       "uuid": "681020b2-d4d5-4d88-9444-fa8c2bfdebb8"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\PoolManager.ts": {
@@ -597,7 +597,7 @@
       "uuid": "bac6b7f2-152a-4059-be56-bf2225d99503"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Surround.ts": {
-      "time": 1774370682343.3777,
+      "time": 1775231858915.5405,
       "uuid": "2f588c4b-c668-4079-aafe-050ae2c58993"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Sword.ts": {
@@ -609,7 +609,7 @@
       "uuid": "f02245fa-4c84-47ac-8dfb-32e66f570a58"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Weapon.ts": {
-      "time": 1775189872863.9202,
+      "time": 1775231801365.2505,
       "uuid": "fbfe7fc6-a1c5-4da0-9c7b-adce55407106"
     },
     "D:\\TheIdeal\\momochuji\\assets\\animations.meta": {
@@ -727,7 +727,7 @@
       "uuid": "818041bd-4f58-4704-80c8-3568a81abf75"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\battle.scene": {
-      "time": 1775154117849.5037,
+      "time": 1775233036829.221,
       "uuid": "456a9e1a-aad4-4ef8-9bc7-447bd02fec0a"
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\start.scene": {
@@ -972,7 +972,7 @@
       "time": 1773813032509.642
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\FireballProjectile.ts": {
-      "time": 1774370682346.376,
+      "time": 1775231858211.5547,
       "uuid": "3d134536-fa2f-4b51-8354-d34c2a0b14ab"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\Config.meta": {
@@ -1042,7 +1042,7 @@
       "uuid": "d6e7f8a9-b1c2-4344-5566-77889900aabb"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\World\\WorldChunkManager.ts": {
-      "time": 1775154109843.3823,
+      "time": 1775231842640.3716,
       "uuid": "c5d6e7f8-a9b0-4233-4455-66778899aabb"
     },
     "D:\\TheIdeal\\momochuji\\assets\\res\\plist.meta": {
@@ -1058,41 +1058,6 @@
     "D:\\TheIdeal\\momochuji\\assets\\res\\plist\\particle_texture.plist": {
       "time": 1774412251093.511,
       "uuid": "b7468acf-2db9-433c-9d1d-3dd8bb366b93"
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled.meta": {
-      "time": 1774417240383.7244
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled": {
-      "time": 1774594703853.313,
-      "uuid": "1a59b06f-16f2-478a-8f93-964ab22eabfe"
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1-1.png.meta": {
-      "time": 1774417240509.7158
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1.png.meta": {
-      "time": 1774417240507.589
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01.png.meta": {
-      "time": 1774417240511.0857
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1.png": {
-      "time": 1774409411501.055,
-      "uuid": "f49d554b-9e4c-4991-a158-a51332ee9810"
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1-1.png": {
-      "time": 1774413326910.764,
-      "uuid": "31716788-fbcf-4351-9d4c-4453d1916e8b"
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01.png": {
-      "time": 1774408746383.0798,
-      "uuid": "83befa20-acaa-40c1-8903-82589a5d50eb"
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\new_map.png": {
-      "time": 1774546885053.2336,
-      "uuid": "eea8842d-17f4-4106-8451-84db098bb71e"
-    },
-    "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\new_map.png.meta": {
-      "time": 1774547060993.684
     },
     "D:\\TheIdeal\\momochuji\\assets\\resources\\Img.meta": {
       "time": 1774594658082.1184
@@ -1311,7 +1276,7 @@
       "time": 1775192285788.8599
     },
     "D:\\TheIdeal\\momochuji\\assets\\scene\\Home.scene": {
-      "time": 1775200919671.9524,
+      "time": 1775228042484.0261,
       "uuid": "95e26ce0-0ada-4e08-8b2b-c96c6b391083"
     },
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\SpriteStandLoop.ts.meta": {
@@ -1320,6 +1285,48 @@
     "D:\\TheIdeal\\momochuji\\assets\\Scripts\\SpriteStandLoop.ts": {
       "time": 1775193020546.7976,
       "uuid": "7c9e1a2b-3d4f-5e6a-9b0c-1d2e3f4a5b6c"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\HomeStartGame.ts.meta": {
+      "time": 1775227288489.264
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\HomeStartGame.ts": {
+      "time": 1775228046369.9287,
+      "uuid": "a8f3c2d1-4e5b-6a7c-8d9e-0f1a2b3c4d5e"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\icons.meta": {
+      "time": 1775228728513.6853
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\icons": {
+      "time": 1775228728522.4958,
+      "uuid": "baacd91f-dd2c-4fc8-9884-7e7b37fa91c7"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\icons\\setting.png.meta": {
+      "time": 1775228728573.0713
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\image\\icons\\setting.png": {
+      "time": 1775228561251.7048,
+      "uuid": "7e815feb-cf41-482d-be68-04e1cdf61510"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattlePauseMenu.ts.meta": {
+      "time": 1775229526507.4382
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattlePauseMenu.ts": {
+      "time": 1775231904531.109,
+      "uuid": "23798e94-8dfd-4218-9970-9ae9182e70bf"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattleMenuHudMount.ts.meta": {
+      "time": 1775231687168.05
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattlePause.ts.meta": {
+      "time": 1775231934091.7405
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattleMenuHudMount.ts": {
+      "time": 1775233071354.057,
+      "uuid": "b2c3d4e5-f6a7-4890-bcde-f12345678901"
+    },
+    "D:\\TheIdeal\\momochuji\\assets\\Scripts\\BattlePause.ts": {
+      "time": 1775231678626.8413,
+      "uuid": "c3d4e5f6-a7b8-4901-cdef-123456789012"
     }
   },
   "missing": {
@@ -1562,6 +1569,31 @@
       "path": "D:\\TheIdeal\\momochuji\\assets\\scene\\HOME.scene",
       "time": 1775192285787.8428,
       "removeTime": 1775192297887
+    },
+    "1a59b06f-16f2-478a-8f93-964ab22eabfe": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\image\\tiled",
+      "time": 1774594703853.313,
+      "removeTime": 1775228728506
+    },
+    "31716788-fbcf-4351-9d4c-4453d1916e8b": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1-1.png",
+      "time": 1774413326910.764,
+      "removeTime": 1775228728506
+    },
+    "f49d554b-9e4c-4991-a158-a51332ee9810": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01-1.png",
+      "time": 1774409411501.055,
+      "removeTime": 1775228728506
+    },
+    "83befa20-acaa-40c1-8903-82589a5d50eb": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\01.png",
+      "time": 1774408746383.0798,
+      "removeTime": 1775228728506
+    },
+    "eea8842d-17f4-4106-8451-84db098bb71e": {
+      "path": "D:\\TheIdeal\\momochuji\\assets\\image\\tiled\\new_map.png",
+      "time": 1774546885053.2336,
+      "removeTime": 1775228728506
     }
   }
 }
